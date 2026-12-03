@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Alyaa Najwa | Sports Portfolio</title>
+<meta name="description" content="Alyaa Najwa Mohamad's sports portfolio across PR, journalism, social media and marketing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:ital,wght@0,600;1,800&family=Barlow:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: a kit-launch page. Black pitch, one lime slash behind the portrait; lime-footed cards for the sports posts, then the work in sections. */
+:root{
+  --bg:#0B0B0A;
+  --panel:#141412;
+  --ink:#F4F5EF;
+  --muted:#A3A69A;
+  --line:#2A2B26;
+  --lime:#D6E51F;
+  --on-lime:#0B0B0A;
+  --f-display:"Anton",Impact,"Arial Narrow",sans-serif;
+  --f-cond:"Barlow Condensed","Arial Narrow",sans-serif;
+  --f-body:"Barlow",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
+:focus-visible{outline:2px solid var(--lime);outline-offset:3px;border-radius:4px}
+.eyebrow{font-weight:600;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+.eyebrow::after{content:"";display:block;width:28px;height:3px;background:var(--lime);margin-top:14px}
+.lime{color:var(--lime)}
+
+/* nav */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:16px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:22px;letter-spacing:.04em}
+.logo svg{width:26px;height:26px;fill:var(--lime)}
+.bar nav{display:flex;gap:28px}
+.bar nav a{text-decoration:none;font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding-bottom:6px;border-bottom:2px solid transparent}
+.bar nav a:hover{color:var(--lime);border-color:var(--lime)}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:14px;letter-spacing:.05em;text-transform:uppercase;padding:12px 18px;border-radius:7px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;font-family:var(--f-body)}
+.btn.solid{background:var(--lime);border-color:var(--lime);color:var(--on-lime)}
+.btn svg{width:20px;height:12px;stroke:currentColor;fill:none;stroke-width:2}
+.bar .btn{padding:9px 14px;font-size:13px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding-block:64px}
+.hero-copy{min-width:0;position:relative;z-index:2}
+.roles{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.roles b{color:var(--lime);font-weight:700}
+.roles i{width:1px;height:14px;background:var(--line);display:inline-block}
+.hero h1{font-family:var(--f-display);font-size:clamp(60px,9vw,118px);line-height:.92;text-transform:uppercase;margin-top:24px}
+.hero h1 span{display:block}
+.lede{font-size:18px;max-width:46ch;margin:24px 0 0}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.since{margin:30px 0 0;padding-left:14px;border-left:3px solid var(--lime);font-size:15px;line-height:1.45;max-width:40ch}
+
+.portrait{position:relative;min-width:0;display:flex;justify-content:center}
+.slash{position:absolute;top:-120px;bottom:-120px;left:30%;width:60%;background:var(--lime);clip-path:polygon(45% 0,100% 0,55% 100%,0 100%);z-index:0}
+.photo{position:relative;z-index:1;appearance:none;border:0;padding:0;background:none;cursor:zoom-in;width:min(470px,100%);border-radius:16px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.6);transform:rotate(2deg);transition:transform .25s ease}
+.photo:hover{transform:rotate(0)}
+.photo img{display:block;width:100%;height:auto}
+.photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#F4F5EF;font-size:13px;font-weight:600;text-align:left}
+
+section{padding-block:80px}
+.sec{border-bottom:1px solid var(--line)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.sh h2{font-family:var(--f-display);font-size:clamp(40px,5vw,60px);line-height:1;text-transform:uppercase;margin-top:18px}
+.sh p{margin:0;color:var(--muted);max-width:46ch}
+
+/* experience */
+.fit{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.fcol{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.fcol .tag{align-self:flex-start;font-family:var(--f-cond);font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;background:var(--lime);color:var(--on-lime);padding:4px 10px;border-radius:5px}
+.fcol h3{font-family:var(--f-display);font-size:30px;line-height:1;text-transform:uppercase}
+.fcol .intro{margin:0;font-size:14.5px;color:var(--muted);padding-bottom:14px;border-bottom:1px solid var(--line)}
+.fcol ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
+.fcol li{position:relative;padding-left:20px;font-size:15px;line-height:1.45}
+.fcol li b{font-weight:inherit;color:inherit}
+.fcol li::before{content:"";position:absolute;left:0;top:.5em;width:9px;height:9px;background:var(--lime);transform:skewX(-18deg)}
+
+/* sports posts */
+.play{display:grid;grid-template-columns:.85fr 2.15fr;gap:28px;align-items:center}
+.play-head h2{font-family:var(--f-display);font-size:clamp(44px,5vw,60px);line-height:1;text-transform:uppercase}
+.play-head .script{display:block;font-family:var(--f-cond);font-style:italic;font-weight:800;color:var(--lime);font-size:clamp(46px,5.4vw,66px);line-height:1;margin-top:8px;text-transform:uppercase}
+.brush{width:200px;height:24px;display:block;margin-top:6px}
+.play-head p{margin:30px 0 0;max-width:34ch}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pcard{appearance:none;border:0;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer;border-radius:16px;overflow:hidden;background:var(--lime);display:flex;flex-direction:column;min-width:0;transition:transform .2s ease}
+.pcard:hover{transform:translateY(-4px)}
+.pcard .ph{aspect-ratio:4/5;overflow:hidden;max-width:100%;position:relative;background:#000}
+.pcard .ph img{width:100%;height:100%;object-fit:contain;display:block}
+.pcard .count{position:absolute;right:10px;top:10px;background:rgba(11,11,10,.8);color:#F4F5EF;font-size:12px;font-weight:600;padding:4px 9px;border-radius:6px}
+.pcard .ft{display:flex;gap:12px;align-items:center;padding:16px;color:var(--on-lime);flex:1}
+.ico{width:38px;height:38px;border-radius:50%;background:var(--on-lime);display:grid;place-items:center;flex-shrink:0}
+.ico svg{width:20px;height:20px;stroke:var(--lime);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pcard h3{font-weight:700;font-size:17px;letter-spacing:.03em;text-transform:uppercase;line-height:1.1}
+.pcard p{margin:3px 0 0;font-size:14px;line-height:1.3}
+
+.subh{font-family:var(--f-display);font-weight:400;font-size:28px;text-transform:uppercase;margin:48px 0 18px}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+.vcard{appearance:none;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit;text-align:left;padding:0;border-radius:12px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;min-width:0}
+.vcard:hover{border-color:var(--lime)}
+.vcard .vt{position:relative;aspect-ratio:9/16;max-width:100%;background:#000}
+.vcard .vt img{width:100%;height:100%;object-fit:cover;display:block}
+.vcard .play{position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;background:var(--lime)}
+.vcard .play::after{content:"";position:absolute;left:19px;top:14px;border-style:solid;border-width:10px 0 10px 15px;border-color:transparent transparent transparent var(--on-lime)}
+.vcard .dur{position:absolute;right:8px;top:8px;background:rgba(0,0,0,.75);color:#F4F5EF;font-size:12px;font-weight:600;padding:3px 7px;border-radius:5px;font-variant-numeric:tabular-nums}
+.vcard .vb{padding:10px 12px 12px;font-size:14px;font-weight:600;line-height:1.3}
+.pages{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:24px}
+.page{appearance:none;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit;text-align:left;padding:18px;border-radius:14px;cursor:pointer;display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center;min-width:0}
+.page:hover{border-color:var(--lime)}
+.page img{width:100%;border-radius:8px;display:block;aspect-ratio:9/16;object-fit:cover;object-position:top}
+.page > div{display:flex;flex-direction:column;gap:6px;min-width:0}
+.page .plat{font-family:var(--f-cond);font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.page h3{font-family:var(--f-display);font-size:28px;text-transform:uppercase;line-height:1}
+.page .handle{color:var(--lime);font-weight:600;font-size:14px}
+.page .nums{display:flex;gap:22px}
+.page .nums b{display:block;font-family:var(--f-display);font-weight:400;font-size:32px;line-height:1.1;font-variant-numeric:tabular-nums}
+.page .nums span{font-size:12.5px;color:var(--muted)}
+.page p{margin:0;font-size:14.5px;color:var(--muted)}
+.photos{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.photos button{appearance:none;border:0;padding:0;background:var(--panel);cursor:zoom-in;border-radius:12px;overflow:hidden;position:relative;min-width:0;color:#F4F5EF;font:inherit;text-align:left}
+.photos img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+.photos span{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.8));font-size:13px;font-weight:600}
+.scroll video{display:block;width:100%;max-height:78vh;background:#000}
+
+/* article grids */
+.agrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.art{appearance:none;border:1px solid var(--line);background:var(--panel);color:inherit;font:inherit;text-align:left;padding:0;border-radius:12px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;min-width:0;transition:border-color .2s ease}
+.art:hover{border-color:var(--lime)}
+.art .th{aspect-ratio:16/10;overflow:hidden;max-width:100%}
+.art .th img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.art .bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.art .sport{font-family:var(--f-cond);font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--lime)}
+.art h3{font-weight:600;font-size:15.5px;line-height:1.35}
+.art .meta{margin-top:auto;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;gap:8px;font-variant-numeric:tabular-nums}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:22px}
+.chip{appearance:none;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:600 13px var(--f-body);letter-spacing:.04em;text-transform:uppercase;padding:8px 14px;border-radius:999px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--lime);border-color:var(--lime);color:var(--on-lime)}
+.chips .gap{width:1px;height:22px;background:var(--line);margin-inline:6px}
+.wc{margin-left:auto;font-size:13px;color:var(--muted)}
+
+/* own pages */
+.own{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:40px}
+.own .yr{font-family:var(--f-display);font-size:clamp(90px,14vw,180px);line-height:.85;color:var(--lime)}
+.own .yr small{display:block;font-family:var(--f-body);font-weight:600;font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);margin-top:14px}
+.own h2{font-family:var(--f-display);font-size:clamp(34px,4vw,48px);line-height:1;text-transform:uppercase;margin:16px 0}
+.own p{margin:0 0 12px;max-width:56ch}
+.own .plats{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.own .plats span{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;border:1px solid var(--lime);color:var(--lime)}
+
+/* social */
+.soc{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.acct{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.acct .plat{font-family:var(--f-cond);font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.acct h3{font-family:var(--f-display);font-size:30px;text-transform:uppercase;line-height:1}
+.acct .handle{color:var(--lime);font-weight:600;font-size:14px;text-decoration:none}
+.acct p{margin:0;font-size:14.5px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:14px;margin-top:16px}
+.stat{padding:24px 22px;min-width:0}
+.stat + .stat{border-left:1px solid var(--line)}
+.stat b{display:block;font-family:var(--f-display);font-weight:400;font-size:clamp(36px,4vw,50px);line-height:1;color:var(--lime);font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:8px;font-size:14px;color:var(--muted);line-height:1.4}
+
+/* live */
+.live{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.live h3{font-family:var(--f-display);font-size:28px;text-transform:uppercase;padding-bottom:12px;border-bottom:3px solid var(--lime)}
+.item{padding-block:16px;border-bottom:1px solid var(--line)}
+.item .m{font-family:var(--f-cond);font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--lime)}
+.item h4{margin:4px 0 6px;font-size:17px;font-weight:700;line-height:1.25}
+.item p{margin:0;font-size:14.5px;color:var(--muted)}
+
+/* about */
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:56px}
+.about h2{font-family:var(--f-display);font-size:clamp(40px,5vw,60px);line-height:1;text-transform:uppercase;margin:18px 0 22px}
+.about p{margin:0 0 14px;max-width:62ch}
+.tl{list-style:none;margin:20px 0 0;padding:0}
+.tl li{display:grid;grid-template-columns:110px 1fr;gap:14px;padding-block:14px;border-top:1px solid var(--line)}
+.tl li:last-child{border-bottom:1px solid var(--line)}
+.tl .when{color:var(--lime);font-family:var(--f-cond);font-weight:600;font-size:15px;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.tl b{display:block;font-size:16px}
+.tl span{font-size:14px;color:var(--muted)}
+.creds{font-size:14.5px;color:var(--muted);margin-top:18px}
+.creds b{color:var(--ink)}
+.tl + .creds{margin-top:32px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tools span{font-size:13px;padding:6px 11px;border-radius:999px;border:1px solid var(--line)}
+
+.strip{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.strip div{display:flex;gap:16px;align-items:center;padding:30px 22px;min-width:0}
+.strip div + div{border-left:1px solid var(--line)}
+.strip svg{width:40px;height:40px;stroke:var(--lime);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.strip b{display:block;font-size:15px;letter-spacing:.04em;text-transform:uppercase}
+.strip span{font-size:14px;color:var(--muted)}
+
+.contact{background:var(--lime);color:var(--on-lime);border-radius:18px;padding:40px;display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.contact h2{font-family:var(--f-display);font-size:clamp(42px,6vw,76px);line-height:.95;text-transform:uppercase}
+.contact .lines{display:flex;flex-direction:column;gap:10px;font-weight:600;font-size:16px;min-width:0}
+.contact .lines > div{display:flex;align-items:center;gap:10px;flex-wrap:wrap;overflow-wrap:anywhere}
+.contact button{appearance:none;border:1.5px solid var(--on-lime);background:transparent;color:var(--on-lime);font:600 12px var(--f-body);letter-spacing:.06em;text-transform:uppercase;border-radius:6px;padding:4px 9px;cursor:pointer}
+footer{padding-block:30px 50px;color:var(--muted);font-size:13px}
+
+.viewer{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.82);display:flex;justify-content:center;padding:calc(env(safe-area-inset-top,0px) + 16px) max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 16px) max(16px,env(safe-area-inset-left,0px))}
+.viewer[hidden]{display:none}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;width:min(760px,100%);display:flex;flex-direction:column;overflow:hidden}
+.panel header{display:flex;gap:16px;align-items:flex-start;justify-content:space-between;padding:16px 18px;border-bottom:1px solid var(--line)}
+.panel header h3{font-size:16px;font-weight:600;line-height:1.35}
+.panel .sub{font-size:12.5px;color:var(--muted);margin-top:4px}
+.panel .acts{display:flex;gap:8px;flex-shrink:0}
+.ib{appearance:none;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:8px;padding:7px 11px;font:600 13px var(--f-body);cursor:pointer;text-decoration:none;white-space:nowrap}
+.ib.go{background:var(--lime);color:var(--on-lime);border-color:var(--lime)}
+.scroll{overflow:auto;flex:1;display:flex;flex-direction:column;gap:8px;padding:8px;background:#000}
+.scroll img{display:block;width:100%;height:auto}
+
+@media (max-width:960px){
+  .hero .wrap,.play,.about,.live,.soc,.fit,.own{grid-template-columns:1fr}
+  .portrait{padding-block:24px;overflow:hidden;border-radius:18px}
+  .slash{top:0;bottom:0}
+  .stats,.strip,.photos{grid-template-columns:1fr 1fr}
+  .pages{grid-template-columns:1fr}
+  .stat:nth-child(3),.strip div:nth-child(3){border-left:0}
+  .stat:nth-child(n+3),.strip div:nth-child(n+3){border-top:1px solid var(--line)}
+  .bar nav{display:none}
+  .own{padding:28px 22px;gap:20px}
+}
+@media (max-width:620px){
+  .cards{grid-template-columns:1fr 1fr}
+  .page{grid-template-columns:90px 1fr}
+  .stats,.strip{grid-template-columns:1fr}
+  .stat + .stat,.strip div + div{border-left:0;border-top:1px solid var(--line)}
+  .contact{padding:28px 22px}
+  .bar .btn{display:none}
+  .photo{width:min(360px,100%)}
+}
+@media (prefers-reduced-motion:reduce){.photo,.pcard{transition:none}.photo:hover,.pcard:hover{transform:none}}
+</style>
+</head>
+<body>
+
+
+<div class="bar"><div class="wrap">
+  <a class="logo" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>ALYAA</a>
+  <nav aria-label="Sections">
+    <a href="#experience">Experience</a><a href="#coverage">Sports</a><a href="#long">Reviews</a><a href="#own">Fan pages</a><a href="#social">Social</a><a href="#about">About</a>
+  </nav>
+  <a class="btn" href="#contact">Get in touch</a>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="hero-copy">
+    <div class="roles"><b>Sports</b><i></i><span>PR</span><span>·</span><span>Social media</span><span>·</span><span>Marketing</span><span>·</span><span>Journalism</span></div>
+    <h1><span>Where sport</span><span class="lime">meets story</span></h1>
+    <p class="lede">I’m Alyaa Najwa, a sports lover with experience in journalism, social media, PR and marketing. As an editor and writer, I covered product launches and press events, so I understand what the media needs: a clear angle, accurate facts and a quick reply.</p>
+    <div class="cta">
+      <a class="btn solid" href="#contact">Get in touch <svg viewBox="0 0 22 12" aria-hidden="true"><path d="M0 6h20M15 1l5 5-5 5"/></svg></a>
+    </div>
+    <p class="since">Covering sport online <span class="lime">since 2012</span>, from my own fan pages to Hrga.my.</p>
+  </div>
+  <div class="portrait">
+    <div class="slash" aria-hidden="true"></div>
+    <button class="photo" type="button" id="me" aria-label="View photo of Alyaa at the Petronas Malaysia Open 2025">
+      <figure style="margin:0"><img src="me.jpg" alt="Alyaa Najwa giving two thumbs up in front of the giant shuttlecock at the Petronas Malaysia Open 2025"><figcaption>At the Petronas Malaysia Open 2025</figcaption></figure>
+    </button>
+  </div>
+</div></header>
+
+<main>
+<section id="experience" class="sec"><div class="wrap">
+  <div class="sh">
+    <div><div class="eyebrow">Experience</div><h2>What I <span class="lime">can bring</span></h2></div>
+    <p>What I’ve done and achieved so far, across three areas of my work.</p>
+  </div>
+  <div class="fit">
+    <div class="fcol">
+      <span class="tag">Media relations</span>
+      <h3>Working with the media</h3>
+      <p class="intro">As an editor, I worked closely with brands, agencies and PR teams.</p>
+      <ul>
+        <li>Worked with brands, agencies and PR teams on <b>70+</b> product launches and press events across tech, sports, food and lifestyle.</li>
+        <li>Published <b>1,170+</b> articles in English and Malay, from news based on press releases and media briefings to hands-on reviews, buying guides, listicles and features.</li>
+        <li>Wrote for <b>3</b> sites, PriceShop, Hrga.my and JustZan, so I know how press releases, media kits and briefings are used in a newsroom.</li>
+        <li>Hosted a PriceShop interview video, made with USIM’s Faculty of Leadership and Management and its New Media Communications students.</li>
+      </ul>
+    </div>
+    <div class="fcol">
+      <span class="tag">Events &amp; live</span>
+      <h3>On the ground</h3>
+      <p class="intro">I’ve represented our brands at events, run livestreams and covered sports events in person.</p>
+      <ul>
+        <li>Represented PriceShop for <b>2</b> days at the PPTM National Day Gadgets Exhibition, introducing the brand, selling tech products and running games and prizes.</li>
+        <li>Ran livestream sales for <b>3</b> different projects: produced PriceShop × DirectD gadget sales, and hosted JustZan fan sales and AsyiqMuslim clothing sales.</li>
+        <li>Filmed on site at <b>6</b> sports events, including a media session with Racing Bulls F1 driver Liam Lawson, the Badminton Perodua Malaysia Masters 2024 and 2026, and the MotoGP Season Launch.</li>
+        <li>Supported <b>30+</b> customer studio photoshoots, guiding poses, keeping sessions on time and preparing props.</li>
+      </ul>
+    </div>
+    <div class="fcol">
+      <span class="tag">Social media &amp; marketing</span>
+      <h3>Growing audiences</h3>
+      <p class="intro">I adapt stories for each platform, engage with the community and track what works.</p>
+      <ul>
+        <li>Turned PriceShop’s website articles into TikTok, Threads, Facebook and Instagram content, reaching <b>10M+</b> views in ten months and growing TikTok from 400 to <b>20,000+</b> followers.</li>
+        <li>Launched Hrga.my’s TikTok from zero and built it to <b>7,000+</b> followers and <b>7M+</b> views in its first year with sports, food and deals carousels and videos.</li>
+        <li>Grew the Hrga.my website from 23,000 to <b>100,000</b> annual active users by researching audience interests, writing relevant articles and sharing them across social media.</li>
+        <li>Ran paid ads for <b>30+</b> client campaigns on Facebook, Instagram, TikTok and YouTube, tracking KPIs, adjusting plans and reporting results to clients.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="coverage" class="sec"><div class="wrap">
+  <div class="sh">
+    <div><div class="eyebrow">Sports news &amp; features</div><h2>On the <span class="lime">sports desk</span></h2></div>
+    <p>News and features across football, motorsport, athletics, cycling, sepak takraw, pickleball, multi-sport games and sports gear. Tap a story to read it.</p>
+  </div>
+  <div class="agrid" id="agrid"></div>
+</div></section>
+
+<section id="long" class="sec"><div class="wrap">
+  <div class="sh">
+    <div><div class="eyebrow">Long-form articles</div><h2>Reviews &amp; <span class="lime">guides</span></h2></div>
+    <p>In-depth reviews and practical guides for PriceShop, Hrga.my and JustZan. Reviews come from hands-on testing, and guides from research and comparison.</p>
+  </div>
+  <div class="chips" role="group" aria-label="Filter articles">
+    <span id="kchips" style="display:contents">
+      <button class="chip" type="button" data-k="all" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-k="review" aria-pressed="false">Reviews</button>
+      <button class="chip" type="button" data-k="feature" aria-pressed="false">Guides</button>
+    </span>
+    <span class="gap" aria-hidden="true"></span>
+    <span id="bchips" style="display:contents">
+      <button class="chip" type="button" data-b="all" aria-pressed="true">All brands</button>
+      <button class="chip" type="button" data-b="priceshop" aria-pressed="false">PriceShop</button>
+      <button class="chip" type="button" data-b="hrga" aria-pressed="false">Hrga.my</button>
+      <button class="chip" type="button" data-b="justzan" aria-pressed="false">JustZan</button>
+    </span>
+    <span class="wc" id="wcount" aria-live="polite"></span>
+  </div>
+  <div class="agrid" id="egrid"></div>
+</div></section>
+
+<section id="own" class="sec"><div class="wrap">
+  <div class="own">
+    <div class="yr">2012<small>My own sports pages, started</small></div>
+    <div>
+      <div class="eyebrow">Personal project</div>
+      <h2>A sports newsroom <span class="lime">of one</span></h2>
+      <p>Before any job title, I ran my own sports pages on Facebook, Instagram, Twitter and later TikTok. I covered sports news every day: following official channels, other outlets and my own references, checking the facts, then writing it up so fans got the result, the story and the next fixture fast.</p>
+      <p>It taught me how sports news breaks, which sources to trust, and what makes fans stop, read and share. Below are the pages I still run, some of the videos I edited for them, and a few of the events I’ve been to.</p>
+      <div class="plats"><span>Facebook</span><span>Instagram</span><span>Twitter / X</span><span>TikTok</span></div>
+    </div>
+  </div>
+
+  <div class="pages">
+    <button class="page" type="button" data-img="fan/sportsrandomm" data-title="Letsgo Malaysia (@sportsrandomm) on TikTok">
+      <img src="fan/sportsrandomm_t.jpg" alt="" loading="lazy">
+      <div><span class="plat">TikTok · My own page</span><h3>Letsgo Malaysia</h3><span class="handle">@sportsrandomm</span>
+      <div class="nums"><div><b>18.1K</b><span>followers</span></div><div><b>1.8M</b><span>likes</span></div></div>
+      <p>A sports fan page where I share information, schedules, action and results.</p></div>
+    </button>
+    <button class="page" type="button" data-img="fan/cristiano7my" data-title="CRISTIANO7MY on Instagram">
+      <img src="fan/cristiano7my_t.jpg" alt="" loading="lazy">
+      <div><span class="plat">Instagram · My own page</span><h3>Cristiano7MY</h3><span class="handle">@cristiano7my</span>
+      <div class="nums"><div><b>5,280</b><span>followers</span></div></div>
+      <p>A Cristiano Ronaldo fan page for Malaysian football fans, sharing everything about Ronaldo.</p></div>
+    </button>
+  </div>
+
+  <h3 class="subh">Videos I edited for my pages</h3>
+  <div class="vgrid" id="fan-videos"></div>
+
+  <h3 class="subh">At the venue</h3>
+  <div class="photos">
+    <button type="button" data-img="fan/atc2023" data-title="Asian Track Cycling Championships 2023"><img src="fan/atc2023_t.jpg" alt="Alyaa giving a thumbs up beside the Asian Track Championships 2023 banner at the National Velodrome" loading="lazy"><span>Asian Track Cycling Championships 2023</span></button>
+    <button type="button" data-img="fan/ltdl2025" data-title="Le Tour de Langkawi 2025"><img src="fan/ltdl2025_t.jpg" alt="Alyaa at Le Tour de Langkawi 2025" loading="lazy"><span>Le Tour de Langkawi 2025</span></button>
+    <button type="button" data-img="fan/mo2025" data-title="Petronas Malaysia Open 2025"><img src="fan/mo2025_t.jpg" alt="Alyaa beside the Petronas Malaysia Open 2025 banner" loading="lazy"><span>Petronas Malaysia Open 2025</span></button>
+    <button type="button" data-img="fan/snapdragon" data-title="Meet and greet with Manchester United former players at a Snapdragon media event"><img src="fan/snapdragon_t.jpg" alt="Alyaa giving a thumbs up at a meet and greet with a former Manchester United player at a Snapdragon media event" loading="lazy"><span>Meet &amp; greet with Manchester United ex-players, Snapdragon media event</span></button>
+  </div>
+</div></section>
+
+<section id="posts" class="sec"><div class="wrap">
+  <div class="play">
+  <div class="play-head">
+    <h2>Not just posts</h2>
+    <span class="script">A game plan</span>
+    <svg class="brush" viewBox="0 0 200 24" aria-hidden="true"><path d="M4 16 C60 6 130 4 196 8 M20 20 C80 13 140 12 180 14" stroke="#D6E51F" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+    <p>Fans want the information, the schedule, the action and the result, fast. Here are some of the sports posts I made for Hrga.my and PriceShop.</p>
+  </div>
+  <div class="cards">
+    <button class="pcard" type="button" data-set="bdm">
+      <div class="ph"><img src="posts/mo-359_t.jpg" alt="" loading="lazy"><span class="count">6 posts</span></div>
+      <div class="ft"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="18" r="3"/><path d="M10 16 6 4M14 16l4-12M12 15V3"/></svg></span><div><h3>Badminton</h3><p>Malaysia Open 2026 covers, schedules and results</p></div></div>
+    </button>
+    <button class="pcard" type="button" data-set="f1">
+      <div class="ph"><img src="work/img011_t.jpg" alt="" loading="lazy"><span class="count">8 slides</span></div>
+      <div class="ft"><span class="ico"><svg viewBox="0 0 24 24"><path d="M5 21V4M5 4h12l-2 4 2 4H5"/></svg></span><div><h3>Motorsport</h3><p>F1 Bahrain GP tickets by grandstand</p></div></div>
+    </button>
+    <button class="pcard" type="button" data-set="f1v">
+      <div class="ph"><img src="posts/f1v-77_t.jpg" alt="" loading="lazy"><span class="count">5 slides</span></div>
+      <div class="ft"><span class="ico"><svg viewBox="0 0 24 24"><path d="M5 21V4M5 4h12l-2 4 2 4H5"/></svg></span><div><h3>Motorsport</h3><p>F1 at Sepang volunteer call: requirements and roles</p></div></div>
+    </button>
+    <button class="pcard" type="button" data-set="run">
+      <div class="ph"><img src="posts/utmb-4_t.jpg" alt="" loading="lazy"><span class="count">3 posts</span></div>
+      <div class="ft"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="14" cy="4" r="2"/><path d="M6 21l3-6 3 2v4M9 15l2-6 4 3 3 1M8 9l3-1"/></svg></span><div><h3>Running</h3><p>UTMB 2026 giveaway and event article</p></div></div>
+    </button>
+    <button class="pcard" type="button" data-set="ps">
+      <div class="ph"><img src="posts/ps-5_t.jpg" alt="" loading="lazy"><span class="count">4 slides</span></div>
+      <div class="ft"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.7M12 17h.01"/></svg></span><div><h3>Did you know?</h3><p>PriceShop fun facts on badminton’s brand ambassadors</p></div></div>
+    </button>
+    <button class="pcard" type="button" id="wc-card">
+      <div class="ph"><img src="covers/hrga-311.jpg" alt="" loading="lazy" style="object-fit:cover"><span class="count">Article</span></div>
+      <div class="ft"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/></svg></span><div><h3>Football</h3><p>FIFA World Cup 2026 daily schedules and results</p></div></div>
+    </button>
+  </div>
+  </div>
+  <h3 class="subh">Filmed on site</h3>
+  <div class="vgrid" id="site-videos"></div>
+</div></section>
+
+<section id="social" class="sec"><div class="wrap">
+  <div class="sh">
+    <div><div class="eyebrow">Social media</div><h2>Feeds that <span class="lime">grow</span></h2></div>
+    <p>I planned, wrote, designed and posted for these accounts, and tracked what moved the numbers.</p>
+  </div>
+  <div class="soc">
+    <div class="acct">
+      <span class="plat">TikTok · Threads · Facebook · Instagram</span>
+      <h3>PriceShop Malaysia</h3>
+      <a class="handle" href="https://www.tiktok.com/@priceshopmalaysia" target="_blank" rel="noopener">@priceshopmalaysia</a>
+      <p>Grew TikTok from about 400 to over 20,000 followers and reached 10M+ views in ten months with news, buying guides and reviews, and adapted the same stories for Threads, Facebook and Instagram.</p>
+    </div>
+    <div class="acct">
+      <span class="plat">TikTok · Threads · Facebook · Instagram</span>
+      <h3>Hrga.my</h3>
+      <a class="handle" href="https://www.tiktok.com/@hrga.my" target="_blank" rel="noopener">@hrga.my</a>
+      <p>Launched the account and grew it with sports carousels, event news, lifestyle guides, tips and videos, reaching 7M+ TikTok views and 7,000+ followers in its first year.</p>
+    </div>
+  </div>
+  <div class="stats" aria-label="Social media results">
+    <div class="stat"><b>10M+</b><span>PriceShop views in ten months, mainly on TikTok</span></div>
+    <div class="stat"><b>400 → 20K</b><span>PriceShop TikTok followers</span></div>
+    <div class="stat"><b>7M+</b><span>Hrga.my TikTok views and 7,000+ followers in year one</span></div>
+    <div class="stat"><b>23K → 100K</b><span>Hrga.my website annual active users</span></div>
+  </div>
+</div></section>
+
+<section id="live" class="sec"><div class="wrap">
+  <div class="sh">
+    <div><div class="eyebrow">On camera &amp; on the ground</div><h2>Live, video <span class="lime">&amp; events</span></h2></div>
+  </div>
+  <div class="live">
+    <div>
+      <h3>Livestreams</h3>
+      <div class="item"><div class="m">PriceShop · 2026</div><h4>PriceShop × DirectD Clearance Sale</h4><p>Briefed the host and partner team, planned the show flow, made promo content and ran the technical setup.</p></div>
+      <div class="item"><div class="m">JustZan · 2025</div><h4>JustZan Payday Sale</h4><p>Hosted product livestreams during the Payday Sale.</p></div>
+      <div class="item"><div class="m">AsyiqMuslim · 2023</div><h4>Activewear and clothing sales</h4><p>Hosted live sales on Facebook and Shopee.</p></div>
+    </div>
+    <div>
+      <h3>Video</h3>
+      <div class="item"><div class="m">Hrga.my · 2026</div><h4>Hrga.my × MakanQuest</h4><p>Planned, filmed, hosted and edited a TikTok video series with a guest creator.</p></div>
+      <div class="item"><div class="m">PriceShop · 2026</div><h4>PriceShop × USIM interviews</h4><p>Hosted an interview video with USIM students, made together with the Faculty of Leadership and Management.</p></div>
+      <div class="item"><div class="m">PriceShop · Hrga.my</div><h4>Unboxings and first looks</h4><p>Short-form hands-on videos of phones, wearables and gadgets.</p></div>
+    </div>
+    <div>
+      <h3>Events</h3>
+      <div class="item"><div class="m">PriceShop · 2025</div><h4>PPTM National Day Gadgets Exhibition</h4><p>Ran the PriceShop booth for two days with product sales, games and prizes.</p></div>
+      <div class="item"><div class="m">Hrga.my</div><h4>Fan giveaways</h4><p>Ran follower giveaways, including 20 race slots for the Malaysia Ultra-Trail by UTMB 2026.</p></div>
+      <div class="item"><div class="m">Brands &amp; agencies</div><h4>Launches and press events</h4><p>Covered launches as media, tracked campaigns against KPIs and wrote client reports.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="about" class="sec"><div class="wrap about">
+  <div>
+    <div class="eyebrow">About</div>
+    <h2>Sports was <span class="lime">my first beat</span></h2>
+    <p>Sport is where I started telling stories online, on my own pages in 2012. A degree in New Media Communications at USIM turned that habit into a career.</p>
+    <p>At Hrga.my and PriceShop I covered F1 and MotoGP in Malaysia, the Petronas Malaysia Open, Le Tour de Langkawi, the FIFA World Cup, the Commonwealth Games and the running scene, alongside tech and lifestyle news. I worked closely with brands, agencies and PR teams, and learned what makes a story worth covering.</p>
+    <p>I’m looking for a role in sports PR, media, social media or marketing where I can keep doing this every day.</p>
+  </div>
+  <div>
+    <div class="eyebrow">Career</div>
+    <ul class="tl">
+      <li><span class="when">2024 – 2026</span><div><b>Price Guide (PriceShop &amp; Hrga.my)</b><span>Social Media Specialist and Lifestyle Editor</span></div></li>
+      <li><span class="when">2025</span><div><b>JustZan</b><span>Social Media Manager</span></div></li>
+      <li><span class="when">2023</span><div><b>AsyiqMuslim (activewear &amp; food)</b><span>Creative Department Intern</span></div></li>
+    </ul>
+    <p class="creds"><b>BA (Hons) New Media Communications</b>, Universiti Sains Islam Malaysia. Special Excellence Award and eight consecutive Dean’s List semesters.</p>
+    <p class="creds"><b>Languages:</b> Malay (native), English (fluent), Spanish and Arabic (basic).</p>
+  </div>
+</div></section>
+
+<div class="wrap"><div class="strip">
+  <div><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="6" width="22" height="28" rx="2"/><path d="M12 13h12M12 18h12M12 23h8"/></svg><div><b>Media-side view</b><span>I know what journalists need</span></div></div>
+  <div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 10h14v10H14l-4 4v-4H8zM18 24v4h8l4 4v-4h2V18h-6"/></svg><div><b>Bilingual</b><span>English and Bahasa Melayu</span></div></div>
+  <div><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="10" width="20" height="16" rx="2"/><path d="M26 15l8-4v14l-8-4M14 30h6"/></svg><div><b>Camera ready</b><span>Host, film and edit</span></div></div>
+  <div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 32h28M10 28V20M17 28V14M24 28V18M31 28V9"/></svg><div><b>Results tracked</b><span>Analytics and KPI reports</span></div></div>
+</div></div>
+
+<section id="contact"><div class="wrap">
+  <div class="contact">
+    <h2>Let’s get your<br>sport covered</h2>
+    <div class="lines">
+      <div><span id="email">alyaamohamaddd@gmail.com</span><button type="button" data-copy="email">Copy</button></div>
+      <div><a href="https://www.linkedin.com/in/alyaamohamad/" target="_blank" rel="noopener">linkedin.com/in/alyaamohamad</a></div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Alyaa Najwa Mohamad</div></footer>
+
+<div class="viewer" id="viewer" hidden role="dialog" aria-modal="true" aria-labelledby="v-title">
+  <div class="panel">
+    <header>
+      <div style="min-width:0"><h3 id="v-title"></h3><div class="sub" id="v-sub"></div></div>
+      <div class="acts"><a class="ib go" id="v-live" target="_blank" rel="noopener">Open original</a><button class="ib" id="v-close" type="button">Close</button></div>
+    </header>
+    <div class="scroll" id="v-scroll"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const range=(a,b)=>Array.from({length:b-a+1},(_,i)=>'img0'+String(a+i).padStart(2,'0'));
+  const SETS={
+    bdm:{t:'Petronas Malaysia Open 2026',s:'Hrga.my · Posts from different days: cover, schedules and results',imgs:['posts/mo-359','posts/mo-360','posts/mo-361','posts/mo-362','posts/mo-363','posts/mo-364']},
+    f1:{t:'F1 Bahrain GP at Sepang: ticket prices by grandstand',s:'Hrga.my · Carousel · 8 slides',imgs:['work/img011','work/img012','work/img013','work/img014','work/img015','work/img016','work/img017','work/img018']},
+    f1v:{t:'Formula 1 at Sepang: volunteer applications open',s:'Hrga.my · Carousel · 5 slides',imgs:['posts/f1v-77','posts/f1v-78','posts/f1v-79','posts/f1v-80','posts/f1v-81']},
+    run:{t:'Malaysia Ultra-Trail by UTMB 2026',s:'Hrga.my · Giveaway posts and article teaser',imgs:['posts/utmb-4','posts/utmb-5','posts/utmb-6']},
+    ps:{t:'Did you know? Badminton’s brand ambassadors',s:'PriceShop · Carousel · 4 slides',imgs:['posts/ps-5','posts/ps-6','posts/ps-7','posts/ps-8']}
+  };
+  const VIDS={
+    'fan-videos':[['fan-bdm1','Badminton highlight edit',30],['fan-bdm2','Badminton highlight edit',37],['fan-bdm3','Badminton highlight edit',33],['fan-bdm4','Badminton match edit',33],['fan-olympic','Olympics 2024: daily schedule for Malaysian athletes',25],['fan-silat','SEA Games 2022: silat edit',54]],
+    'site-videos':[['site-f1','Media session with Racing Bulls F1 driver Liam Lawson',151],['site-mo2024','Badminton Perodua Malaysia Masters 2024',61],['site-masters','Badminton Perodua Malaysia Masters 2026',132],['site-motogp','MotoGP Season Launch 2026',65],['site-football','All-Star Legends football friendly',134],['site-esports','Infinix × MPL MY esports tournament',34]]
+  };
+
+  const ARTS=[
+    {id:'priceshop-302',sport:'Wearables',date:'27 Oct 2026',lang:'EN',title:'Huawei Watch 6 Series arrives in Malaysia on Nov 3, now open for pre-orders',url:'https://my.priceshop.com/en/news/huawei-watch-6-series-arrives-in-malaysia-on-nov-3-now-open-for-pre-orders/'},
+    {id:'priceshop-301',sport:'Running gear',date:'22 Oct 2026',lang:'EN',title:'Coros Pace 4 Pro: 1.47″ AMOLED display and up to 60-hour GPS battery for RM1,999',url:'https://my.priceshop.com/en/news/coros-pace-4-pro-1-47%e2%80%b3-amoled-display-and-up-to-60-hour-gps-battery-for-rm1999/'},
+    {id:'priceshop-210',sport:'Sports tech',date:'15 Oct 2026',lang:'EN',title:'Oakley Meta HSTN and Vanguard: AI sports glasses with 3K video and voice controls, from RM2,069',url:'https://my.priceshop.com/en/news/oakley-meta-hstn-and-vanguard-ai-sports-glasses-with-3k-video-and-voice-controls-from-rm2069/'},
+    {id:'hrga-306',sport:'Running gear',date:'4 Sep 2026',lang:'BM',title:'HOKA Luaskan Kehadiran di Malaysia dengan Kedai Baharu di Pavilion Kuala Lumpur',url:'https://www.hrga.my/2026/09/04/hoka-luaskan-kehadiran-di-malaysia-dengan-kedai-baharu-di-pavilion-kuala-lumpur-a2/'},
+    {id:'hrga-311',sport:'Football',date:'14 Jun 2026',lang:'BM',title:'Piala Dunia FIFA 2026: Kemas Kini Harian Jadual dan Keputusan Perlawanan',url:'https://www.hrga.my/2026/06/14/piala-dunia-fifa-2026-kemas-kini-harian-jadual-dan-keputusan-perlawanan-a2/'},
+    {id:'hrga-204',sport:'Running',date:'24 Aug 2026',lang:'BM',title:'5 Taman Pilihan di Kuala Lumpur Untuk Jogging dan Latihan Larian',url:'https://www.hrga.my/2026/08/24/5-taman-pilihan-di-kuala-lumpur-untuk-jogging-dan-latihan-larian/'},
+    {id:'hrga-302',sport:'SUKMA',date:'7 Aug 2026',lang:'BM',title:'SUKMA Selangor 2026: Temasya Sukan Terbesar Negara Kembali ke Bumi Darul Ehsan',url:'https://www.hrga.my/2026/08/07/sukma-selangor-2026-temasya-sukan-terbesar-negara-kembali-ke-bumi-darul-ehsan/'},
+    {id:'hrga-303',sport:'Commonwealth Games',date:'24 Jul 2026',lang:'BM',title:'Tirai Sukan Komanwel Glasgow 2026 Dibuka Secara Rasmi, 59 Atlet Galas Cabaran Malaysia',url:'https://www.hrga.my/2026/07/24/tirai-sukan-komanwel-glasgow-2026-dibuka-59-atlet-bawa-cabaran-malaysia/'},
+    {id:'hrga-207',sport:'Formula 1',date:'24 Jul 2026',lang:'BM',title:'F1 Berpotensi Kembali ke Sepang Sebagai Perlumbaan Ganti Susulan Konflik Di Timur Tengah',url:'https://www.hrga.my/2026/07/24/f1-berpotensi-kembali-ke-sepang-pada-oktober-sebagai-perlumbaan-ganti/'},
+    {id:'hrga-307',sport:'MotoGP',date:'1 Jul 2026',lang:'BM',title:'Kontrak Baharu Diluluskan, Malaysia Kekal Dalam Kalendar MotoGP Sehingga 2031',url:'https://www.hrga.my/2026/07/01/kontrak-baharu-diluluskan-malaysia-kekal-dalam-kalendar-motogp-sehingga-2031/'},
+    {id:'hrga-209',sport:'Cycling',date:'26 Jun 2026',lang:'BM',title:'LTdL 2026 Tampilkan 3 Penamat Pendakian Termasuk Gunung Jerai Dalam Edisi Ke-30',url:'https://www.hrga.my/2026/06/26/ltdl-2026-tampilkan-3-penamat-pendakian-termasuk-gunung-jerai-dalam-edisi-ke-30-a2/'},
+    {id:'hrga-304',sport:'Athletics',date:'19 Jun 2026',lang:'BM',title:'Malaysia Open Athletics Championship 2026 Bermula, Kemasukan Percuma di UPM Serdang',url:'https://www.hrga.my/2026/06/19/malaysia-open-athletics-championship-2026-stadium-upm-serdang-a2/'},
+    {id:'hrga-308',sport:'Football',date:'10 Jun 2026',lang:'BM',title:'4 Cara Menonton Piala Dunia FIFA 2026 di Malaysia Secara Percuma dan Berbayar',url:'https://www.hrga.my/2026/06/10/4-cara-menonton-piala-dunia-fifa-2026-di-malaysia-melalui-siaran-percuma-dan-berbayar-a2/'},
+    {id:'hrga-305',sport:'Sepak takraw',date:'15 May 2026',lang:'BM',title:'TM ISTAF Sepaktakraw World Cup 2026: Aksi Pasukan Bertaraf Dunia dan Fiesta Rasa Meriahkan Kuala Lumpur Mei Ini',url:'https://www.hrga.my/2026/05/15/tm-istaf-sepaktakraw-world-cup-2026-stadium-titwangsa-a2/'},
+    {id:'hrga-310',sport:'Trail running',date:'20 Apr 2026',lang:'BM',title:'Malaysia Ultra-Trail by UTMB 2026 Kembali ke Taiping, Tampilkan 5 Kategori Untuk Pelbagai Tahap Pelari',url:'https://www.hrga.my/2026/04/20/malaysia-ultra-trail-by-utmb-2026-kembali-ke-taiping-tampilkan-5-kategori-untuk-pelbagai-tahap-pelari/'},
+    {id:'hrga-309',sport:'Pickleball',date:'10 Feb 2026',lang:'BM',title:'Leapmotor APP Kuala Lumpur Open 2026 Catat Rekod Penyertaan Pickleball Terbesar Malaysia',url:'https://www.hrga.my/2026/02/10/leapmotor-app-kuala-lumpur-open-2026-catat-rekod-penyertaan-pickleball-terbesar-malaysia/'},
+    {id:'hrga-108',sport:'MotoGP',date:'6 Feb 2026',lang:'BM',title:'MotoGP Season Launch Gegarkan Kuala Lumpur Dengan Aksi Jentera, Pelumba dan Konsert Percuma!',url:'https://www.hrga.my/2026/02/06/motogp-season-launch-gegarkan-klcc-hujung-minggu-ini/'}
+  ];
+  const LONG=[{"id": "priceshop-000", "src": "priceshop", "kind": "review", "date": "2026-10-28", "title": "DJI Osmo Pocket 4P review: The Pocket finally zooms in", "url": "https://my.priceshop.com/en/news/dji-osmo-pocket-4p-review-the-pocket-finally-zooms-in/"}, {"id": "priceshop-001", "src": "priceshop", "kind": "review", "date": "2026-10-28", "title": "Samsung Galaxy Tab S12+ review: My MacBook stayed in the drawer all week", "url": "https://my.priceshop.com/en/news/samsung-galaxy-tab-s12-malaysia-review-my-macbook-stayed-in-the-drawer-all-week/"}, {"id": "priceshop-012", "src": "priceshop", "kind": "review", "date": "2026-10-05", "title": "Poco F9 Pro Malaysia review: All grown up, price tag included", "url": "https://my.priceshop.com/en/news/poco-f9-pro-malaysia-review-all-grown-up-price-tag-included/"}, {"id": "priceshop-025", "src": "priceshop", "kind": "review", "date": "2026-06-03", "title": "Realme C100 Malaysia review: A practical budget friendly phone for long days away", "url": "https://my.priceshop.com/en/news/realme-c100-malaysia-review-a-practical-budget-friendly-phone-for-long-days-away/"}, {"id": "priceshop-027", "src": "priceshop", "kind": "review", "date": "2026-04-29", "title": "myFirst Fone M1 review: A smart first device for kids, built with safety in mind", "url": "https://my.priceshop.com/en/news/myfirst-fone-m1-review-a-smart-first-device-for-kids-built-with-safety-in-mind/"}, {"id": "hrga-104", "src": "hrga", "kind": "review", "date": "2026-05-05", "title": "Ulasan boAt Nirvana Ion: Earbuds Mampu Milik Yang Lebih Praktikal Daripada Dijangka", "url": "https://www.hrga.my/2026/05/05/ulasan-boat-nirvana-ion-earbuds-bajet-dengan-bateri-sehingga-120-jam-a2/"}, {"id": "hrga-106", "src": "hrga", "kind": "review", "date": "2026-02-16", "title": "Ulasan REDMI Note 15 Pro 5G: Telefon Kelas Pertengahan Dengan Ketahanan Luar Biasa", "url": "https://www.hrga.my/2026/02/16/ulasan-redmi-note-15-pro-5g-telefon-kelas-pertengahan-dengan-ketahanan-luar-biasa/"}, {"id": "hrga-109", "src": "hrga", "kind": "review", "date": "2026-01-30", "title": "Ulasan Xiaomi 15T Pro – Harga Mampu Milik, Prestasi Setaraf Flagship?", "url": "https://www.hrga.my/2026/01/30/ulasan-xiaomi-15t-pro-harga-mampu-milik-dengan-prestasi-setaraf-flagship/"}, {"id": "hrga-110", "src": "hrga", "kind": "review", "date": "2025-12-19", "title": "Ulasan Nothing Phone (3a) Lite – Rekaan Premium dengan Identiti Unik dalam Telefon Bajet", "url": "https://www.hrga.my/2025/12/19/ulasan-nothing-phone-3a-lite-rekaan-premium-dengan-identiti-unik-dalam-telefon-bajet-harian/"}, {"id": "justzan-064", "src": "justzan", "kind": "review", "date": "2025-12-06", "title": "Living With the BougeRV Portable Air Conditioner — A Complete Take After Weeks of Testing", "url": "https://justzan.com/a-complete-take-after-weeks-of-testing-bougerv-air-conditioner/"}, {"id": "justzan-069", "src": "justzan", "kind": "review", "date": "2025-07-29", "title": "JustZan Ballet Rotating Desktop Fan Review: Small But Mighty Cooling Solution", "url": "https://justzan.com/justzan-ballet-rotating-desktop-fan-review-compact-quiet-and-powerful/"}, {"id": "justzan-071", "src": "justzan", "kind": "review", "date": "2025-07-21", "title": "JustZan Magnetic Snap On Fan Review: This Fan Might Be the Handiest Cooling Gadget You’ll Own", "url": "https://justzan.com/justzan-magnetic-snap-on-fan-review/"}, {"id": "justzan-072", "src": "justzan", "kind": "review", "date": "2025-08-05", "title": "JustZan Foldable Fan With Cooling Pad Review: A Handy Cooling Gadget That Does More Than You’d Expect", "url": "https://justzan.com/justzan-mini-foldable-cooling-pad-fan-review-a-handy-cooling-gadget/"}, {"id": "priceshop-009", "src": "priceshop", "kind": "feature", "date": "2026-10-13", "title": "7 life-saving gadgets under RM50 that are actually worth buying", "url": "https://my.priceshop.com/en/news/7-life-saving-gadgets-under-rm50-that-are-actually-worth-buying/"}, {"id": "priceshop-013", "src": "priceshop", "kind": "feature", "date": "2026-10-01", "title": "Huawei Pura X View first impressions: Its unusual shape is what stands out", "url": "https://my.priceshop.com/en/news/huawei-pura-x-view-first-impressions-its-unusual-shape-is-what-stands-out/"}, {"id": "priceshop-023", "src": "priceshop", "kind": "feature", "date": "2026-08-05", "title": "Selling your old phone? Follow these steps to keep your data safe", "url": "https://my.priceshop.com/en/news/selling-your-old-phone-follow-these-steps-to-keep-your-data-safe/"}, {"id": "hrga-203", "src": "hrga", "kind": "feature", "date": "2026-09-02", "title": "Bila Waktu Terbaik Untuk Tukar Telefon? Ini Perkara Yang Perlu Anda Pertimbangkan", "url": "https://www.hrga.my/2026/09/02/bila-waktu-terbaik-untuk-tukar-telefon-ini-perkara-yang-perlu-anda-pertimbangkan-a2/"}, {"id": "hrga-100", "src": "hrga", "kind": "feature", "date": "2026-09-08", "title": "Jangan Terburu-Buru Beli Kereta, Semak 6 Perkara Ini Sebelum Membuat Keputusan", "url": "https://www.hrga.my/2026/09/08/jangan-terburu-buru-beli-kereta-semak-6-perkara-ini-sebelum-membuat-keputusan/"}, {"id": "justzan-066", "src": "justzan", "kind": "feature", "date": "2025-08-12", "title": "Best Fan for Bedside? Comparing JustZan’s Desktop Circulator Fan vs. Ballet Fan for Sleep Use", "url": "https://justzan.com/desktop-circulator-fan-vs-ballet-fan-for-sleep-use/"}, {"id": "justzan-067", "src": "justzan", "kind": "feature", "date": "2025-09-19", "title": "High Speed Portable Fan vs. Foldable Fan With Cooling Pad: Which One Fits Your Lifestyle?", "url": "https://justzan.com/high-speed-portable-fan-vs-foldable-fan-with-cooling-pad/"}];
+  const PUB={priceshop:'PriceShop',hrga:'Hrga.my',justzan:'JustZan'},LANG={priceshop:'EN',hrga:'BM',justzan:'EN'},KIND={review:'Review',feature:'Guide'};
+  const fmt=d=>new Date(d+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+
+  const V=document.getElementById('viewer'),VS=document.getElementById('v-scroll'),live=document.getElementById('v-live');let last=null;
+  function open(title,sub,srcs,url){last=document.activeElement;
+    VS.replaceChildren(...srcs.map((s,i)=>{const im=document.createElement('img');im.src=s;im.alt=title+(srcs.length>1?' ('+(i+1)+'/'+srcs.length+')':'');im.loading=i?'lazy':'eager';return im;}));
+    document.getElementById('v-title').textContent=title;document.getElementById('v-sub').textContent=sub;
+    if(url){live.href=url;live.hidden=false}else live.hidden=true;
+    V.hidden=false;VS.scrollTop=0;document.getElementById('v-close').focus();}
+  function close(){V.hidden=true;VS.querySelectorAll('video').forEach(v=>v.pause());VS.replaceChildren();if(last)last.focus();}
+  document.getElementById('v-close').addEventListener('click',close);
+  V.addEventListener('click',e=>{if(e.target===V)close()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!V.hidden)close()});
+  document.querySelectorAll('[data-set]').forEach(b=>b.addEventListener('click',()=>{const s=SETS[b.dataset.set];open(s.t,s.s,s.imgs.map(n=>''+n+'.jpg'));}));
+  document.querySelectorAll('[data-img]').forEach(b=>b.addEventListener('click',()=>open(b.dataset.title,'',[''+b.dataset.img+'.jpg'])));
+  const mmss=x=>Math.floor(x/60)+':'+String(x%60).padStart(2,'0');
+  function playVideo(id,title){last=document.activeElement;const v=document.createElement('video');v.src='vid/'+id+'.mp4';v.poster='vid/'+id+'_t.jpg';v.controls=true;v.playsInline=true;v.preload='metadata';
+    VS.replaceChildren(v);document.getElementById('v-title').textContent=title;document.getElementById('v-sub').textContent='Video';live.hidden=true;V.hidden=false;document.getElementById('v-close').focus();}
+  Object.entries(VIDS).forEach(([gid,list])=>document.getElementById(gid).replaceChildren(...list.map(([id,title,d])=>{const b=document.createElement('button');b.type='button';b.className='vcard';
+    b.innerHTML='<div class="vt"><img loading="lazy" alt=""><span class="play"></span><span class="dur"></span></div><div class="vb"></div>';
+    b.querySelector('img').src='vid/'+id+'_t.jpg';b.querySelector('.dur').textContent=mmss(d);b.querySelector('.vb').textContent=title;
+    b.addEventListener('click',()=>playVideo(id,title));return b;})));
+  document.getElementById('wc-card').addEventListener('click',()=>open('Piala Dunia FIFA 2026: Kemas Kini Harian Jadual dan Keputusan Perlawanan','Hrga.my · Football · 14 Jun 2026',['archive/hrga-311.jpg'],'https://www.hrga.my/2026/06/14/piala-dunia-fifa-2026-kemas-kini-harian-jadual-dan-keputusan-perlawanan-a2/'));
+  document.getElementById('me').addEventListener('click',()=>open('Alyaa Najwa','At the Petronas Malaysia Open 2025',['me.jpg']));
+
+  function card(a,label,pub,date,sub){const b=document.createElement('button');b.type='button';b.className='art';
+    b.innerHTML='<div class="th"><img loading="lazy" alt=""></div><div class="bd"><span class="sport"></span><h3></h3><div class="meta"><span class="pub"></span><span class="dt"></span></div></div>';
+    b.querySelector('img').src='covers/'+a.id+'.jpg';b.querySelector('.sport').textContent=label;b.querySelector('h3').textContent=a.title;
+    b.querySelector('.pub').textContent=pub;b.querySelector('.dt').textContent=date;
+    b.addEventListener('click',()=>open(a.title,sub,['archive/'+a.id+'.jpg'],a.url));return b;}
+  const src=a=>a.id.split('-')[0];
+  ARTS.sort((a,b)=>new Date(b.date)-new Date(a.date));
+  document.getElementById('agrid').replaceChildren(...ARTS.map(a=>card(a,a.sport,PUB[src(a)]+' · '+a.lang,a.date,PUB[src(a)]+' · '+a.sport+' · '+a.date)));
+
+  const eg=document.getElementById('egrid'),wc=document.getElementById('wcount');const st={k:'all',b:'all'};
+  function erender(){const list=LONG.filter(a=>(st.k==='all'||a.kind===st.k)&&(st.b==='all'||a.src===st.b));wc.textContent=list.length+' articles';
+    eg.replaceChildren(...list.map(a=>card(a,KIND[a.kind],PUB[a.src]+' · '+LANG[a.src],fmt(a.date),PUB[a.src]+' · '+KIND[a.kind]+' · '+fmt(a.date))));}
+  [['kchips','k'],['bchips','b']].forEach(([id,key])=>document.getElementById(id).addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;
+    document.querySelectorAll('#'+id+' .chip').forEach(x=>x.setAttribute('aria-pressed',x===c));st[key]=c.dataset[key];erender();}));
+  erender();
+
+  document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>{const el=document.getElementById(b.dataset.copy);
+    const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1500)};
+    const sel=()=>{const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);};
+    try{navigator.clipboard.writeText(el.textContent).then(done,sel)}catch(err){sel()}}));
+})();
+</script>
+
+</body>
+</html>
