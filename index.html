@@ -578,11 +578,11 @@ footer{padding-block:30px 50px;color:var(--muted);font-size:13px}
   document.querySelectorAll('[data-set]').forEach(b=>b.addEventListener('click',()=>{const s=SETS[b.dataset.set];open(s.t,s.s,s.imgs.map(n=>''+n+'.jpg'));}));
   document.querySelectorAll('[data-img]').forEach(b=>b.addEventListener('click',()=>open(b.dataset.title,'',[''+b.dataset.img+'.jpg'])));
   const mmss=x=>Math.floor(x/60)+':'+String(x%60).padStart(2,'0');
-  function playVideo(id,title){last=document.activeElement;const v=document.createElement('video');v.src='vid/'+id+'.mp4';v.poster='vid/'+id+'_t.jpg';v.controls=true;v.playsInline=true;v.preload='metadata';
+  function playVideo(id,title){last=document.activeElement;const v=document.createElement('video');const dir=id.startsWith('fan')?'fanvid/':'vid/';v.src=dir+id+'.mp4';v.poster=dir+id+'_t.jpg';v.controls=true;v.playsInline=true;v.preload='metadata';
     VS.replaceChildren(v);document.getElementById('v-title').textContent=title;document.getElementById('v-sub').textContent='Video';live.hidden=true;V.hidden=false;document.getElementById('v-close').focus();}
   Object.entries(VIDS).forEach(([gid,list])=>document.getElementById(gid).replaceChildren(...list.map(([id,title,d])=>{const b=document.createElement('button');b.type='button';b.className='vcard';
     b.innerHTML='<div class="vt"><img loading="lazy" alt=""><span class="play"></span><span class="dur"></span></div><div class="vb"></div>';
-    b.querySelector('img').src='vid/'+id+'_t.jpg';b.querySelector('.dur').textContent=mmss(d);b.querySelector('.vb').textContent=title;
+    b.querySelector('img').src=(id.startsWith('fan')?'fanvid/':'vid/')+id+'_t.jpg';b.querySelector('.dur').textContent=mmss(d);b.querySelector('.vb').textContent=title;
     b.addEventListener('click',()=>playVideo(id,title));return b;})));
   document.getElementById('wc-card').addEventListener('click',()=>open('Piala Dunia FIFA 2026: Kemas Kini Harian Jadual dan Keputusan Perlawanan','Hrga.my · Football · 14 Jun 2026',['archive/hrga-311.jpg'],'https://www.hrga.my/2026/06/14/piala-dunia-fifa-2026-kemas-kini-harian-jadual-dan-keputusan-perlawanan-a2/'));
   document.getElementById('me').addEventListener('click',()=>open('Alyaa Najwa','At the Petronas Malaysia Open 2025',['me.jpg']));
