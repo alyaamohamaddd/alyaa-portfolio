@@ -179,6 +179,16 @@ section{padding-block:80px}
 .item p{margin:0;font-size:14.5px;color:var(--muted)}
 
 /* about */
+.toolbox{margin-top:48px;padding-top:36px;border-top:1px solid var(--line)}
+.tgroups{display:grid;grid-template-columns:repeat(3,1fr);gap:24px 28px;margin-top:22px}
+.tg{min-width:0}
+.tg h4{margin:0 0 10px;font-family:var(--f-cond);font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.tchips{display:flex;flex-wrap:wrap;gap:8px}
+.tchip{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;padding:7px 12px 7px 10px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
+.tchip svg{width:16px;height:16px;fill:var(--lime);flex-shrink:0}
+.tchip svg [fill="none"]{fill:none}
+.tchip svg path[fill="currentColor"]{fill:var(--lime)}
+.tchip svg rect{stroke:var(--lime)}
 .about{display:grid;grid-template-columns:1.2fr 1fr;gap:56px}
 .about h2{font-family:var(--f-display);font-size:clamp(40px,5vw,60px);line-height:1;text-transform:uppercase;margin:18px 0 22px}
 .about p{margin:0 0 14px;max-width:62ch}
@@ -225,6 +235,7 @@ footer{padding-block:30px 50px;color:var(--muted);font-size:13px}
   .portrait{padding-block:24px;overflow:hidden;border-radius:18px}
   .slash{top:0;bottom:0}
   .stats,.strip,.photos{grid-template-columns:1fr 1fr}
+  .tgroups{grid-template-columns:1fr 1fr}
   .pages{grid-template-columns:1fr}
   .stat:nth-child(3),.strip div:nth-child(3){border-left:0}
   .stat:nth-child(n+3),.strip div:nth-child(n+3){border-top:1px solid var(--line)}
@@ -234,7 +245,7 @@ footer{padding-block:30px 50px;color:var(--muted);font-size:13px}
 @media (max-width:620px){
   .cards{grid-template-columns:1fr 1fr}
   .page{grid-template-columns:90px 1fr}
-  .stats,.strip{grid-template-columns:1fr}
+  .stats,.strip,.tgroups{grid-template-columns:1fr}
   .stat + .stat,.strip div + div{border-left:0;border-top:1px solid var(--line)}
   .contact{padding:28px 22px}
   .bar .btn{display:none}
@@ -249,7 +260,7 @@ footer{padding-block:30px 50px;color:var(--muted);font-size:13px}
 <div class="bar"><div class="wrap">
   <a class="logo" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>ALYAA</a>
   <nav aria-label="Sections">
-    <a href="#experience">Experience</a><a href="#coverage">Sports</a><a href="#long">Reviews</a><a href="#own">Fan pages</a><a href="#social">Social</a><a href="#about">About</a>
+    <a href="#experience">Experience</a><a href="#about">About</a><a href="#coverage">Sports</a><a href="#own">Fan pages</a><a href="#social">Social</a><a href="#long">Reviews</a>
   </nav>
   <a class="btn" href="#contact">Get in touch</a>
 </div></div>
@@ -284,7 +295,7 @@ footer{padding-block:30px 50px;color:var(--muted);font-size:13px}
       <h3>Working with the media</h3>
       <p class="intro">As an editor, I worked closely with brands, agencies and PR teams.</p>
       <ul>
-        <li>Worked with brands, agencies and PR teams on <b>70+</b> product launches and press events across tech, sports, food and lifestyle.</li>
+        <li>Attended <b>70+</b> product launches and press events across tech, sports, food and lifestyle, working with the brands, agencies and PR teams behind them.</li>
         <li>Published <b>1,170+</b> articles in English and Malay, from news based on press releases and media briefings to hands-on reviews, buying guides, listicles and features.</li>
         <li>Wrote for <b>3</b> sites, PriceShop, Hrga.my and JustZan, so I know how press releases, media kits and briefings are used in a newsroom.</li>
         <li>Hosted a PriceShop interview video, made with USIM’s Faculty of Leadership and Management and its New Media Communications students.</li>
@@ -295,9 +306,9 @@ footer{padding-block:30px 50px;color:var(--muted);font-size:13px}
       <h3>On the ground</h3>
       <p class="intro">I’ve represented our brands at events, run livestreams and covered sports events in person.</p>
       <ul>
-        <li>Represented PriceShop for <b>2</b> days at the PPTM National Day Gadgets Exhibition, introducing the brand, selling tech products and running games and prizes.</li>
-        <li>Ran livestream sales for <b>3</b> different projects: produced PriceShop × DirectD gadget sales, and hosted JustZan fan sales and AsyiqMuslim clothing sales.</li>
-        <li>Filmed on site at <b>6</b> sports events, including a media session with Racing Bulls F1 driver Liam Lawson, the Badminton Perodua Malaysia Masters 2024 and 2026, and the MotoGP Season Launch.</li>
+        <li>Represented PriceShop at the PPTM National Day Gadgets Exhibition, introducing the brand to visitors, selling tech products and running games and prizes.</li>
+        <li>Ran livestream sales for <b>3</b> different projects: produced PriceShop × DirectD gadget sales, and hosted JustZan fan sales and AsyiqMuslim daily clothing sales.</li>
+        <li>Filmed on site at <b>10+</b> sports events, including a media session with Racing Bulls F1 driver Liam Lawson, the Badminton Perodua Malaysia Masters 2024 and 2026, and the MotoGP Season Launch.</li>
         <li>Supported <b>30+</b> customer studio photoshoots, guiding poses, keeping sessions on time and preparing props.</li>
       </ul>
     </div>
@@ -315,74 +326,44 @@ footer{padding-block:30px 50px;color:var(--muted);font-size:13px}
   </div>
 </div></section>
 
+<section id="about" class="sec"><div class="wrap"><div class="about">
+  <div>
+    <div class="eyebrow">About</div>
+    <h2>Sports was <span class="lime">my first beat</span></h2>
+    <p>Sport is where I started telling stories online, on my own pages in 2012. A degree in New Media Communications at USIM turned that habit into a career.</p>
+    <p>At Hrga.my and PriceShop I covered F1 and MotoGP in Malaysia, the Petronas Malaysia Open, Le Tour de Langkawi, the FIFA World Cup, the Commonwealth Games and the running scene, alongside tech and lifestyle news. I worked closely with brands, agencies and PR teams, and learned what makes a story worth covering.</p>
+    <p>I’m looking for a role in sports PR, media, social media or marketing where I can keep doing this every day.</p>
+  </div>
+  <div>
+    <div class="eyebrow">Career</div>
+    <ul class="tl">
+      <li><span class="when">2024 – 2026</span><div><b>Price Guide (PriceShop &amp; Hrga.my)</b><span>Social Media Specialist and Lifestyle Editor</span></div></li>
+      <li><span class="when">2025</span><div><b>JustZan</b><span>Social Media Manager</span></div></li>
+      <li><span class="when">2023</span><div><b>AsyiqMuslim (activewear &amp; food)</b><span>Creative Department Intern</span></div></li>
+    </ul>
+    <p class="creds"><b>BA (Hons) New Media Communications</b>, Universiti Sains Islam Malaysia. Special Excellence Award and eight consecutive Dean’s List semesters.</p>
+    <p class="creds"><b>Languages:</b> English (native), Malay (native), Spanish and Arabic (basic).</p>
+  </div>
+</div>
+  <div class="toolbox">
+    <div class="eyebrow">Tools I use</div>
+    <div class="tgroups">
+      <div class="tg"><h4>Social media platforms</h4><div class="tchips"><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>Facebook</span><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>Instagram</span><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok</span><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg>Threads</span><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>X</span><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>YouTube</span></div></div>
+      <div class="tg"><h4>Social media management</h4><div class="tchips"><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a6.624 6.624 0 0 0 .265.86 5.297 5.297 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927 1.497 0 2.633-.671 3.965-2.444.76-1.012 1.144-1.626 2.663-4.32l.756-1.339.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314 1.046.987 1.992 1.22 3.06 1.22 1.075 0 1.876-.355 2.455-.843a3.743 3.743 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745 0-2.72-.681-5.357-2.084-7.45-1.282-1.912-2.957-2.93-4.716-2.93-1.047 0-2.088.467-3.053 1.308-.652.57-1.257 1.29-1.82 2.05-.69-.875-1.335-1.547-1.958-2.056-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999 1.132 1.748 1.647 4.195 1.647 6.4 0 1.548-.368 2.9-1.839 2.9-.58 0-1.027-.23-1.664-1.004-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a44.908 44.908 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327 1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338-1.191 1.649-1.81 1.817-2.486 1.817-.524 0-1.038-.237-1.383-.794-.263-.426-.464-1.13-.464-2.046 0-2.221.63-4.535 1.66-6.088.454-.687.964-1.226 1.533-1.533a2.264 2.264 0 0 1 1.088-.285z"/></svg>Meta Business Suite</span><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok Studio</span><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok Live Studio</span></div></div>
+      <div class="tg"><h4>Advertising</h4><div class="tchips"><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a6.624 6.624 0 0 0 .265.86 5.297 5.297 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927 1.497 0 2.633-.671 3.965-2.444.76-1.012 1.144-1.626 2.663-4.32l.756-1.339.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314 1.046.987 1.992 1.22 3.06 1.22 1.075 0 1.876-.355 2.455-.843a3.743 3.743 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745 0-2.72-.681-5.357-2.084-7.45-1.282-1.912-2.957-2.93-4.716-2.93-1.047 0-2.088.467-3.053 1.308-.652.57-1.257 1.29-1.82 2.05-.69-.875-1.335-1.547-1.958-2.056-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999 1.132 1.748 1.647 4.195 1.647 6.4 0 1.548-.368 2.9-1.839 2.9-.58 0-1.027-.23-1.664-1.004-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a44.908 44.908 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327 1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338-1.191 1.649-1.81 1.817-2.486 1.817-.524 0-1.038-.237-1.383-.794-.263-.426-.464-1.13-.464-2.046 0-2.221.63-4.535 1.66-6.088.454-.687.964-1.226 1.533-1.533a2.264 2.264 0 0 1 1.088-.285z"/></svg>Meta Ads Manager</span><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok Ads Manager</span><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.9998 22.9291C1.7908 22.9291 0 21.1383 0 18.9293s1.7908-3.9998 3.9998-3.9998 3.9998 1.7908 3.9998 3.9998-1.7908 3.9998-3.9998 3.9998zm19.4643-6.0004L15.4632 3.072C14.3586 1.1587 11.9121.5028 9.9988 1.6074S7.4295 5.1585 8.5341 7.0718l8.0009 13.8567c1.1046 1.9133 3.5511 2.5679 5.4644 1.4646 1.9134-1.1046 2.568-3.5511 1.4647-5.4644zM7.5137 4.8438L1.5645 15.1484A4.5 4.5 0 0 1 4 14.4297c2.5597-.0075 4.6248 2.1585 4.4941 4.7148l3.2168-5.5723-3.6094-6.25c-.4499-.7793-.6322-1.6394-.5878-2.4784z"/></svg>Google Ad Manager</span></div></div>
+      <div class="tg"><h4>Analytics and SEO</h4><div class="tchips"><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.84 2.9982v17.9987c.0086 1.6473-1.3197 2.9897-2.967 2.9984a2.9808 2.9808 0 01-.3677-.0208c-1.528-.226-2.6477-1.5558-2.6105-3.1V3.1204c-.0369-1.5458 1.0856-2.8762 2.6157-3.1 1.6361-.1915 3.1178.9796 3.3093 2.6158.014.1201.0208.241.0202.3619zM4.1326 18.0548c-1.6417 0-2.9726 1.331-2.9726 2.9726C1.16 22.6691 2.4909 24 4.1326 24s2.9726-1.3309 2.9726-2.9726-1.331-2.9726-2.9726-2.9726zm7.8728-9.0098c-.0171 0-.0342 0-.0513.0003-1.6495.0904-2.9293 1.474-2.891 3.1256v7.9846c0 2.167.9535 3.4825 2.3505 3.763 1.6118.3266 3.1832-.7152 3.5098-2.327.04-.1974.06-.3983.0593-.5998v-8.9585c.003-1.6474-1.33-2.9852-2.9773-2.9882z"/></svg>Google Analytics 4</span><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.548 1.156L6.832 2.872v1.682h1.716zm0 3.398v.035H6.832v-.035H3.386L0 7.844v3.577h2.826V8.94c0-.525.429-.954.954-.954h16.476c.525 0 .954.43.954.954v2.48h2.754V7.844l-3.386-3.29H17.3v.035h-1.717v-.035zm7.035 0H17.3V2.872l-1.717-1.716zM8.679 1.188V2.84h6.773V1.188zm11.471 7.07a.834.834 0 00-.132.01l-.543.002c-5.216.014-10.432-.008-15.648.01-.435-.063-.794.436-.716.883v2.264h17.812c-.016-.888.045-1.782-.034-2.666-.104-.342-.427-.502-.739-.502zm-15.422.634a.689.698 0 01.689.698.689.698 0 01-.689.697.689.698 0 01-.688-.697.689.698 0 01.688-.698zm2.134 0a.689.698 0 01.689.698.689.698 0 01-.689.697.689.698 0 01-.688-.697.689.698 0 01.688-.698zM.036 11.645v9.156c0 1.05.858 1.908 1.907 1.908h.883V11.645zm21.174 0v11.064h.882c1.05 0 1.908-.858 1.908-1.908v-9.156zM4.057 13.133v6.85h6.137v-6.85zm13.243.021v3.777l-1.708.977-1.708-.977v-3.758a4.006 4.006 0 000 7.23v2.441h3.457v-2.442a4.006 4.006 0 00-.041-7.248zm-13.243 8.26v1.43h7.925v-1.43z"/></svg>Google Search Console</span><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a6.624 6.624 0 0 0 .265.86 5.297 5.297 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927 1.497 0 2.633-.671 3.965-2.444.76-1.012 1.144-1.626 2.663-4.32l.756-1.339.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314 1.046.987 1.992 1.22 3.06 1.22 1.075 0 1.876-.355 2.455-.843a3.743 3.743 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745 0-2.72-.681-5.357-2.084-7.45-1.282-1.912-2.957-2.93-4.716-2.93-1.047 0-2.088.467-3.053 1.308-.652.57-1.257 1.29-1.82 2.05-.69-.875-1.335-1.547-1.958-2.056-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999 1.132 1.748 1.647 4.195 1.647 6.4 0 1.548-.368 2.9-1.839 2.9-.58 0-1.027-.23-1.664-1.004-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a44.908 44.908 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327 1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338-1.191 1.649-1.81 1.817-2.486 1.817-.524 0-1.038-.237-1.383-.794-.263-.426-.464-1.13-.464-2.046 0-2.221.63-4.535 1.66-6.088.454-.687.964-1.226 1.533-1.533a2.264 2.264 0 0 1 1.088-.285z"/></svg>Meta Insights</span><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok Analytics</span></div></div>
+      <div class="tg"><h4>Content and editing</h4><div class="tchips"><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zM6.962 7.68c.754 0 1.337.549 1.405 1.2.069.583-.171 1.097-.822 1.406-.343.171-.48.172-.549.069-.034-.069 0-.137.069-.206.617-.514.617-.926.548-1.508-.034-.378-.308-.618-.583-.618-1.2 0-2.914 2.674-2.674 4.629.103.754.549 1.646 1.509 1.646.308 0 .65-.103.96-.24.5-.264.799-.47 1.097-.8-.073-.885.704-2.046 1.851-2.046.515 0 .926.205.96.583.068.514-.377.582-.514.582s-.378-.034-.378-.17c-.034-.138.309-.07.275-.378-.035-.206-.24-.274-.446-.274-.72 0-1.131.994-1.029 1.611.035.275.172.549.447.549.205 0 .514-.31.617-.755.068-.308.343-.514.583-.514.102 0 .17.034.205.171v.138c-.034.137-.137.548-.102.651 0 .069.034.171.17.171.092 0 .436-.18.777-.459.117-.59.253-1.298.253-1.357.034-.24.137-.48.617-.48.103 0 .171.034.205.171v.138l-.136.617c.445-.583 1.097-.994 1.508-.994.172 0 .309.102.309.274 0 .103 0 .274-.069.446-.137.377-.309.96-.412 1.474 0 .137.035.274.207.274.171 0 .685-.206 1.096-.754l.007-.004c-.002-.068-.007-.134-.007-.202 0-.411.035-.754.104-.994.068-.274.411-.514.617-.514.103 0 .205.069.205.171 0 .035 0 .103-.034.137-.137.446-.24.857-.24 1.269 0 .24.034.582.102.788 0 .034.035.069.07.069.068 0 .548-.445.89-1.028-.308-.206-.48-.549-.48-.96 0-.72.446-1.097.858-1.097.343 0 .617.24.617.72 0 .308-.103.65-.274.96h.102a.77.77 0 0 0 .584-.24.293.293 0 0 1 .134-.117c.335-.425.83-.74 1.41-.74.48 0 .924.205.959.582.068.515-.378.618-.515.618l-.002-.002c-.138 0-.377-.035-.377-.172 0-.137.309-.068.274-.376-.034-.206-.24-.275-.446-.275-.686 0-1.13.891-1.028 1.611.034.275.171.583.445.583.206 0 .515-.308.652-.754.068-.274.343-.514.583-.514.103 0 .17.034.205.171 0 .069 0 .206-.137.652-.17.308-.171.48-.137.617.034.274.171.48.309.583.034.034.068.102.068.102 0 .069-.034.138-.137.138-.034 0-.068 0-.103-.035-.514-.205-.72-.548-.789-.891-.205.24-.445.377-.72.377-.445 0-.89-.411-.96-.926a1.609 1.609 0 0 1 .075-.649c-.203.13-.422.203-.623.203h-.17c-.447.652-.927 1.098-1.27 1.303a.896.896 0 0 1-.377.104c-.068 0-.171-.035-.205-.104-.095-.152-.156-.392-.193-.667-.481.527-1.145.805-1.453.805-.343 0-.548-.206-.582-.55v-.376c.102-.754.377-1.2.377-1.337a.074.074 0 0 0-.069-.07c-.24 0-1.028.824-1.166 1.373l-.103.445c-.068.309-.377.515-.582.515-.103 0-.172-.035-.206-.172v-.137l.046-.233c-.435.31-.87.508-1.075.508-.308 0-.48-.172-.514-.412-.206.274-.445.412-.754.412-.352 0-.696-.24-.862-.593-.244.275-.523.553-.852.764-.48.309-1.028.549-1.68.549-.582 0-1.097-.309-1.371-.583-.412-.377-.651-.96-.686-1.509-.205-1.68.823-3.84 2.4-4.8.378-.205.755-.343 1.132-.343zm9.77 3.291c-.104 0-.172.172-.172.343 0 .274.137.583.309.755a1.74 1.74 0 0 0 .102-.583c0-.343-.137-.515-.24-.515z"/></svg>Canva</span><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="13" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 10l5-3v10l-5-3z" fill="currentColor"/></svg>CapCut</span><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.469 6.825c.84 1.537 1.318 3.3 1.318 5.175 0 3.979-2.156 7.456-5.363 9.325l3.295-9.527c.615-1.54.82-2.771.82-3.864 0-.405-.026-.78-.07-1.11m-7.981.105c.647-.03 1.232-.105 1.232-.105.582-.075.514-.93-.067-.899 0 0-1.755.135-2.88.135-1.064 0-2.85-.15-2.85-.15-.585-.03-.661.855-.075.885 0 0 .54.061 1.125.09l1.68 4.605-2.37 7.08L5.354 6.9c.649-.03 1.234-.1 1.234-.1.585-.075.516-.93-.065-.896 0 0-1.746.138-2.874.138-.2 0-.438-.008-.69-.015C4.911 3.15 8.235 1.215 12 1.215c2.809 0 5.365 1.072 7.286 2.833-.046-.003-.091-.009-.141-.009-1.06 0-1.812.923-1.812 1.914 0 .89.513 1.643 1.06 2.531.411.72.89 1.643.89 2.977 0 .915-.354 1.994-.821 3.479l-1.075 3.585-3.9-11.61.001.014zM12 22.784c-1.059 0-2.081-.153-3.048-.437l3.237-9.406 3.315 9.087c.024.053.05.101.078.149-1.12.393-2.325.609-3.582.609M1.211 12c0-1.564.336-3.05.935-4.39L7.29 21.709C3.694 19.96 1.212 16.271 1.211 12M12 0C5.385 0 0 5.385 0 12s5.385 12 12 12 12-5.385 12-12S18.615 0 12 0"/></svg>WordPress</span></div></div>
+      <div class="tg"><h4>Productivity</h4><div class="tchips"><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/></svg>Google Workspace</span><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.147 0H2.853A2.86 2.86 0 000 2.853v18.294A2.86 2.86 0 002.853 24h18.294A2.86 2.86 0 0024 21.147V2.853A2.86 2.86 0 0021.147 0zM10.34 17.287a.953.953 0 01-.953.953h-4a.954.954 0 01-.954-.953V5.38a.953.953 0 01.954-.953h4a.954.954 0 01.953.953zm9.233-5.467a.944.944 0 01-.953.947h-4a.947.947 0 01-.953-.947V5.38a.953.953 0 01.953-.953h4a.954.954 0 01.953.953z"/></svg>Trello</span><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg>Claude</span><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg>ChatGPT</span><span class="tchip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"/></svg>Gemini</span></div></div>
+    </div>
+  </div>
+</div></section>
+
 <section id="coverage" class="sec"><div class="wrap">
   <div class="sh">
     <div><div class="eyebrow">Sports news &amp; features</div><h2>On the <span class="lime">sports desk</span></h2></div>
     <p>News and features across football, motorsport, athletics, cycling, sepak takraw, pickleball, multi-sport games and sports gear. Tap a story to read it.</p>
   </div>
   <div class="agrid" id="agrid"></div>
-</div></section>
-
-<section id="long" class="sec"><div class="wrap">
-  <div class="sh">
-    <div><div class="eyebrow">Long-form articles</div><h2>Reviews &amp; <span class="lime">guides</span></h2></div>
-    <p>In-depth reviews and practical guides for PriceShop, Hrga.my and JustZan. Reviews come from hands-on testing, and guides from research and comparison.</p>
-  </div>
-  <div class="chips" role="group" aria-label="Filter articles">
-    <span id="kchips" style="display:contents">
-      <button class="chip" type="button" data-k="all" aria-pressed="true">All</button>
-      <button class="chip" type="button" data-k="review" aria-pressed="false">Reviews</button>
-      <button class="chip" type="button" data-k="feature" aria-pressed="false">Guides</button>
-    </span>
-    <span class="gap" aria-hidden="true"></span>
-    <span id="bchips" style="display:contents">
-      <button class="chip" type="button" data-b="all" aria-pressed="true">All brands</button>
-      <button class="chip" type="button" data-b="priceshop" aria-pressed="false">PriceShop</button>
-      <button class="chip" type="button" data-b="hrga" aria-pressed="false">Hrga.my</button>
-      <button class="chip" type="button" data-b="justzan" aria-pressed="false">JustZan</button>
-    </span>
-    <span class="wc" id="wcount" aria-live="polite"></span>
-  </div>
-  <div class="agrid" id="egrid"></div>
-</div></section>
-
-<section id="own" class="sec"><div class="wrap">
-  <div class="own">
-    <div class="yr">2012<small>My own sports pages, started</small></div>
-    <div>
-      <div class="eyebrow">Personal project</div>
-      <h2>A sports newsroom <span class="lime">of one</span></h2>
-      <p>Before any job title, I ran my own sports pages on Facebook, Instagram, Twitter and later TikTok. I covered sports news every day: following official channels, other outlets and my own references, checking the facts, then writing it up so fans got the result, the story and the next fixture fast.</p>
-      <p>It taught me how sports news breaks, which sources to trust, and what makes fans stop, read and share. Below are the pages I still run, some of the videos I edited for them, and a few of the events I’ve been to.</p>
-      <div class="plats"><span>Facebook</span><span>Instagram</span><span>Twitter / X</span><span>TikTok</span></div>
-    </div>
-  </div>
-
-  <div class="pages">
-    <button class="page" type="button" data-img="fan/sportsrandomm" data-title="Letsgo Malaysia (@sportsrandomm) on TikTok">
-      <img src="fan/sportsrandomm_t.jpg" alt="" loading="lazy">
-      <div><span class="plat">TikTok · My own page</span><h3>Letsgo Malaysia</h3><span class="handle">@sportsrandomm</span>
-      <div class="nums"><div><b>18.1K</b><span>followers</span></div><div><b>1.8M</b><span>likes</span></div></div>
-      <p>A sports fan page where I share information, schedules, action and results.</p></div>
-    </button>
-    <button class="page" type="button" data-img="fan/cristiano7my" data-title="CRISTIANO7MY on Instagram">
-      <img src="fan/cristiano7my_t.jpg" alt="" loading="lazy">
-      <div><span class="plat">Instagram · My own page</span><h3>Cristiano7MY</h3><span class="handle">@cristiano7my</span>
-      <div class="nums"><div><b>5,280</b><span>followers</span></div></div>
-      <p>A Cristiano Ronaldo fan page for Malaysian football fans, sharing everything about Ronaldo.</p></div>
-    </button>
-  </div>
-
-  <h3 class="subh">Videos I edited for my pages</h3>
-  <div class="vgrid" id="fan-videos"></div>
-
-  <h3 class="subh">At the venue</h3>
-  <div class="photos">
-    <button type="button" data-img="fan/atc2023" data-title="Asian Track Cycling Championships 2023"><img src="fan/atc2023_t.jpg" alt="Alyaa giving a thumbs up beside the Asian Track Championships 2023 banner at the National Velodrome" loading="lazy"><span>Asian Track Cycling Championships 2023</span></button>
-    <button type="button" data-img="fan/ltdl2025" data-title="Le Tour de Langkawi 2025"><img src="fan/ltdl2025_t.jpg" alt="Alyaa at Le Tour de Langkawi 2025" loading="lazy"><span>Le Tour de Langkawi 2025</span></button>
-    <button type="button" data-img="fan/mo2025" data-title="Petronas Malaysia Open 2025"><img src="fan/mo2025_t.jpg" alt="Alyaa beside the Petronas Malaysia Open 2025 banner" loading="lazy"><span>Petronas Malaysia Open 2025</span></button>
-    <button type="button" data-img="fan/snapdragon" data-title="Meet and greet with Manchester United former players at a Snapdragon media event"><img src="fan/snapdragon_t.jpg" alt="Alyaa giving a thumbs up at a meet and greet with a former Manchester United player at a Snapdragon media event" loading="lazy"><span>Meet &amp; greet with Manchester United ex-players, Snapdragon media event</span></button>
-  </div>
 </div></section>
 
 <section id="posts" class="sec"><div class="wrap">
@@ -422,6 +403,45 @@ footer{padding-block:30px 50px;color:var(--muted);font-size:13px}
   </div>
   <h3 class="subh">Filmed on site</h3>
   <div class="vgrid" id="site-videos"></div>
+</div></section>
+
+<section id="own" class="sec"><div class="wrap">
+  <div class="own">
+    <div class="yr">2012<small>My own sports pages, started</small></div>
+    <div>
+      <div class="eyebrow">Personal project</div>
+      <h2>A sports newsroom <span class="lime">of one</span></h2>
+      <p>Before any job title, I ran my own sports pages on Facebook, Instagram, Twitter and later TikTok. I covered sports news every day: following official channels, other outlets and my own references, checking the facts, then writing it up so fans got the result, the story and the next fixture fast.</p>
+      <p>It taught me how sports news breaks, which sources to trust, and what makes fans stop, read and share. Below are the pages I still run, some of the videos I edited for them, and a few of the events I’ve been to.</p>
+      <div class="plats"><span>Facebook</span><span>Instagram</span><span>Twitter / X</span><span>TikTok</span></div>
+    </div>
+  </div>
+
+  <div class="pages">
+    <button class="page" type="button" data-img="fan/sportsrandomm" data-title="Letsgo Malaysia (@sportsrandomm) on TikTok">
+      <img src="fan/sportsrandomm_t.jpg" alt="" loading="lazy">
+      <div><span class="plat">TikTok · My own page</span><h3>Letsgo Malaysia</h3><span class="handle">@sportsrandomm</span>
+      <div class="nums"><div><b>18.1K</b><span>followers</span></div><div><b>1.8M</b><span>likes</span></div></div>
+      <p>A sports fan page where I share information, schedules, action and results.</p></div>
+    </button>
+    <button class="page" type="button" data-img="fan/cristiano7my" data-title="CRISTIANO7MY on Instagram">
+      <img src="fan/cristiano7my_t.jpg" alt="" loading="lazy">
+      <div><span class="plat">Instagram · My own page</span><h3>Cristiano7MY</h3><span class="handle">@cristiano7my</span>
+      <div class="nums"><div><b>5,280</b><span>followers</span></div></div>
+      <p>A Cristiano Ronaldo fan page for Malaysian football fans, sharing everything about Ronaldo.</p></div>
+    </button>
+  </div>
+
+  <h3 class="subh">Videos I edited for my pages</h3>
+  <div class="vgrid" id="fan-videos"></div>
+
+  <h3 class="subh">At the venue</h3>
+  <div class="photos">
+    <button type="button" data-img="fan/atc2023" data-title="Asian Track Cycling Championships 2023"><img src="fan/atc2023_t.jpg" alt="Alyaa giving a thumbs up beside the Asian Track Championships 2023 banner at the National Velodrome" loading="lazy"><span>Asian Track Cycling Championships 2023</span></button>
+    <button type="button" data-img="fan/ltdl2025" data-title="Le Tour de Langkawi 2025"><img src="fan/ltdl2025_t.jpg" alt="Alyaa at Le Tour de Langkawi 2025" loading="lazy"><span>Le Tour de Langkawi 2025</span></button>
+    <button type="button" data-img="fan/mo2025" data-title="Petronas Malaysia Open 2025"><img src="fan/mo2025_t.jpg" alt="Alyaa beside the Petronas Malaysia Open 2025 banner" loading="lazy"><span>Petronas Malaysia Open 2025</span></button>
+    <button type="button" data-img="fan/snapdragon" data-title="Meet and greet with Manchester United former players at a Snapdragon media event"><img src="fan/snapdragon_t.jpg" alt="Alyaa giving a thumbs up at a meet and greet with a former Manchester United player at a Snapdragon media event" loading="lazy"><span>Meet &amp; greet with Manchester United ex-players, Snapdragon media event</span></button>
+  </div>
 </div></section>
 
 <section id="social" class="sec"><div class="wrap">
@@ -477,29 +497,32 @@ footer{padding-block:30px 50px;color:var(--muted);font-size:13px}
   </div>
 </div></section>
 
-<section id="about" class="sec"><div class="wrap about">
-  <div>
-    <div class="eyebrow">About</div>
-    <h2>Sports was <span class="lime">my first beat</span></h2>
-    <p>Sport is where I started telling stories online, on my own pages in 2012. A degree in New Media Communications at USIM turned that habit into a career.</p>
-    <p>At Hrga.my and PriceShop I covered F1 and MotoGP in Malaysia, the Petronas Malaysia Open, Le Tour de Langkawi, the FIFA World Cup, the Commonwealth Games and the running scene, alongside tech and lifestyle news. I worked closely with brands, agencies and PR teams, and learned what makes a story worth covering.</p>
-    <p>I’m looking for a role in sports PR, media, social media or marketing where I can keep doing this every day.</p>
+<section id="long" class="sec"><div class="wrap">
+  <div class="sh">
+    <div><div class="eyebrow">Beyond sport</div><h2>Reviews &amp; <span class="lime">guides</span></h2></div>
+    <p>In-depth reviews and practical guides for PriceShop, Hrga.my and JustZan. Reviews come from hands-on testing, and guides from research and comparison.</p>
   </div>
-  <div>
-    <div class="eyebrow">Career</div>
-    <ul class="tl">
-      <li><span class="when">2024 – 2026</span><div><b>Price Guide (PriceShop &amp; Hrga.my)</b><span>Social Media Specialist and Lifestyle Editor</span></div></li>
-      <li><span class="when">2025</span><div><b>JustZan</b><span>Social Media Manager</span></div></li>
-      <li><span class="when">2023</span><div><b>AsyiqMuslim (activewear &amp; food)</b><span>Creative Department Intern</span></div></li>
-    </ul>
-    <p class="creds"><b>BA (Hons) New Media Communications</b>, Universiti Sains Islam Malaysia. Special Excellence Award and eight consecutive Dean’s List semesters.</p>
-    <p class="creds"><b>Languages:</b> Malay (native), English (fluent), Spanish and Arabic (basic).</p>
+  <div class="chips" role="group" aria-label="Filter articles">
+    <span id="kchips" style="display:contents">
+      <button class="chip" type="button" data-k="all" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-k="review" aria-pressed="false">Reviews</button>
+      <button class="chip" type="button" data-k="feature" aria-pressed="false">Guides</button>
+    </span>
+    <span class="gap" aria-hidden="true"></span>
+    <span id="bchips" style="display:contents">
+      <button class="chip" type="button" data-b="all" aria-pressed="true">All brands</button>
+      <button class="chip" type="button" data-b="priceshop" aria-pressed="false">PriceShop</button>
+      <button class="chip" type="button" data-b="hrga" aria-pressed="false">Hrga.my</button>
+      <button class="chip" type="button" data-b="justzan" aria-pressed="false">JustZan</button>
+    </span>
+    <span class="wc" id="wcount" aria-live="polite"></span>
   </div>
+  <div class="agrid" id="egrid"></div>
 </div></section>
 
 <div class="wrap"><div class="strip">
   <div><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="6" width="22" height="28" rx="2"/><path d="M12 13h12M12 18h12M12 23h8"/></svg><div><b>Media-side view</b><span>I know what journalists need</span></div></div>
-  <div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 10h14v10H14l-4 4v-4H8zM18 24v4h8l4 4v-4h2V18h-6"/></svg><div><b>Bilingual</b><span>English and Bahasa Melayu</span></div></div>
+  <div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 10h14v10H14l-4 4v-4H8zM18 24v4h8l4 4v-4h2V18h-6"/></svg><div><b>Multilingual</b><span>🇬🇧 English · 🇲🇾 Malay · 🇪🇸 Spanish · 🇸🇦 Arabic</span></div></div>
   <div><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="10" width="20" height="16" rx="2"/><path d="M26 15l8-4v14l-8-4M14 30h6"/></svg><div><b>Camera ready</b><span>Host, film and edit</span></div></div>
   <div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 32h28M10 28V20M17 28V14M24 28V18M31 28V9"/></svg><div><b>Results tracked</b><span>Analytics and KPI reports</span></div></div>
 </div></div>
@@ -561,7 +584,7 @@ footer{padding-block:30px 50px;color:var(--muted);font-size:13px}
     {id:'hrga-309',sport:'Pickleball',date:'10 Feb 2026',lang:'BM',title:'Leapmotor APP Kuala Lumpur Open 2026 Catat Rekod Penyertaan Pickleball Terbesar Malaysia',url:'https://www.hrga.my/2026/02/10/leapmotor-app-kuala-lumpur-open-2026-catat-rekod-penyertaan-pickleball-terbesar-malaysia/'},
     {id:'hrga-108',sport:'MotoGP',date:'6 Feb 2026',lang:'BM',title:'MotoGP Season Launch Gegarkan Kuala Lumpur Dengan Aksi Jentera, Pelumba dan Konsert Percuma!',url:'https://www.hrga.my/2026/02/06/motogp-season-launch-gegarkan-klcc-hujung-minggu-ini/'}
   ];
-  const LONG=[{"id": "priceshop-000", "src": "priceshop", "kind": "review", "date": "2026-10-28", "title": "DJI Osmo Pocket 4P review: The Pocket finally zooms in", "url": "https://my.priceshop.com/en/news/dji-osmo-pocket-4p-review-the-pocket-finally-zooms-in/"}, {"id": "priceshop-001", "src": "priceshop", "kind": "review", "date": "2026-10-28", "title": "Samsung Galaxy Tab S12+ review: My MacBook stayed in the drawer all week", "url": "https://my.priceshop.com/en/news/samsung-galaxy-tab-s12-malaysia-review-my-macbook-stayed-in-the-drawer-all-week/"}, {"id": "priceshop-012", "src": "priceshop", "kind": "review", "date": "2026-10-05", "title": "Poco F9 Pro Malaysia review: All grown up, price tag included", "url": "https://my.priceshop.com/en/news/poco-f9-pro-malaysia-review-all-grown-up-price-tag-included/"}, {"id": "priceshop-025", "src": "priceshop", "kind": "review", "date": "2026-06-03", "title": "Realme C100 Malaysia review: A practical budget friendly phone for long days away", "url": "https://my.priceshop.com/en/news/realme-c100-malaysia-review-a-practical-budget-friendly-phone-for-long-days-away/"}, {"id": "priceshop-027", "src": "priceshop", "kind": "review", "date": "2026-04-29", "title": "myFirst Fone M1 review: A smart first device for kids, built with safety in mind", "url": "https://my.priceshop.com/en/news/myfirst-fone-m1-review-a-smart-first-device-for-kids-built-with-safety-in-mind/"}, {"id": "hrga-104", "src": "hrga", "kind": "review", "date": "2026-05-05", "title": "Ulasan boAt Nirvana Ion: Earbuds Mampu Milik Yang Lebih Praktikal Daripada Dijangka", "url": "https://www.hrga.my/2026/05/05/ulasan-boat-nirvana-ion-earbuds-bajet-dengan-bateri-sehingga-120-jam-a2/"}, {"id": "hrga-106", "src": "hrga", "kind": "review", "date": "2026-02-16", "title": "Ulasan REDMI Note 15 Pro 5G: Telefon Kelas Pertengahan Dengan Ketahanan Luar Biasa", "url": "https://www.hrga.my/2026/02/16/ulasan-redmi-note-15-pro-5g-telefon-kelas-pertengahan-dengan-ketahanan-luar-biasa/"}, {"id": "hrga-109", "src": "hrga", "kind": "review", "date": "2026-01-30", "title": "Ulasan Xiaomi 15T Pro – Harga Mampu Milik, Prestasi Setaraf Flagship?", "url": "https://www.hrga.my/2026/01/30/ulasan-xiaomi-15t-pro-harga-mampu-milik-dengan-prestasi-setaraf-flagship/"}, {"id": "hrga-110", "src": "hrga", "kind": "review", "date": "2025-12-19", "title": "Ulasan Nothing Phone (3a) Lite – Rekaan Premium dengan Identiti Unik dalam Telefon Bajet", "url": "https://www.hrga.my/2025/12/19/ulasan-nothing-phone-3a-lite-rekaan-premium-dengan-identiti-unik-dalam-telefon-bajet-harian/"}, {"id": "justzan-064", "src": "justzan", "kind": "review", "date": "2025-12-06", "title": "Living With the BougeRV Portable Air Conditioner — A Complete Take After Weeks of Testing", "url": "https://justzan.com/a-complete-take-after-weeks-of-testing-bougerv-air-conditioner/"}, {"id": "justzan-069", "src": "justzan", "kind": "review", "date": "2025-07-29", "title": "JustZan Ballet Rotating Desktop Fan Review: Small But Mighty Cooling Solution", "url": "https://justzan.com/justzan-ballet-rotating-desktop-fan-review-compact-quiet-and-powerful/"}, {"id": "justzan-071", "src": "justzan", "kind": "review", "date": "2025-07-21", "title": "JustZan Magnetic Snap On Fan Review: This Fan Might Be the Handiest Cooling Gadget You’ll Own", "url": "https://justzan.com/justzan-magnetic-snap-on-fan-review/"}, {"id": "justzan-072", "src": "justzan", "kind": "review", "date": "2025-08-05", "title": "JustZan Foldable Fan With Cooling Pad Review: A Handy Cooling Gadget That Does More Than You’d Expect", "url": "https://justzan.com/justzan-mini-foldable-cooling-pad-fan-review-a-handy-cooling-gadget/"}, {"id": "priceshop-009", "src": "priceshop", "kind": "feature", "date": "2026-10-13", "title": "7 life-saving gadgets under RM50 that are actually worth buying", "url": "https://my.priceshop.com/en/news/7-life-saving-gadgets-under-rm50-that-are-actually-worth-buying/"}, {"id": "priceshop-013", "src": "priceshop", "kind": "feature", "date": "2026-10-01", "title": "Huawei Pura X View first impressions: Its unusual shape is what stands out", "url": "https://my.priceshop.com/en/news/huawei-pura-x-view-first-impressions-its-unusual-shape-is-what-stands-out/"}, {"id": "priceshop-023", "src": "priceshop", "kind": "feature", "date": "2026-08-05", "title": "Selling your old phone? Follow these steps to keep your data safe", "url": "https://my.priceshop.com/en/news/selling-your-old-phone-follow-these-steps-to-keep-your-data-safe/"}, {"id": "hrga-203", "src": "hrga", "kind": "feature", "date": "2026-09-02", "title": "Bila Waktu Terbaik Untuk Tukar Telefon? Ini Perkara Yang Perlu Anda Pertimbangkan", "url": "https://www.hrga.my/2026/09/02/bila-waktu-terbaik-untuk-tukar-telefon-ini-perkara-yang-perlu-anda-pertimbangkan-a2/"}, {"id": "hrga-100", "src": "hrga", "kind": "feature", "date": "2026-09-08", "title": "Jangan Terburu-Buru Beli Kereta, Semak 6 Perkara Ini Sebelum Membuat Keputusan", "url": "https://www.hrga.my/2026/09/08/jangan-terburu-buru-beli-kereta-semak-6-perkara-ini-sebelum-membuat-keputusan/"}, {"id": "justzan-066", "src": "justzan", "kind": "feature", "date": "2025-08-12", "title": "Best Fan for Bedside? Comparing JustZan’s Desktop Circulator Fan vs. Ballet Fan for Sleep Use", "url": "https://justzan.com/desktop-circulator-fan-vs-ballet-fan-for-sleep-use/"}, {"id": "justzan-067", "src": "justzan", "kind": "feature", "date": "2025-09-19", "title": "High Speed Portable Fan vs. Foldable Fan With Cooling Pad: Which One Fits Your Lifestyle?", "url": "https://justzan.com/high-speed-portable-fan-vs-foldable-fan-with-cooling-pad/"}];
+  const LONG=[{"id": "priceshop-000", "src": "priceshop", "kind": "review", "date": "2026-10-28", "title": "DJI Osmo Pocket 4P review: The Pocket finally zooms in", "url": "https://my.priceshop.com/en/news/dji-osmo-pocket-4p-review-the-pocket-finally-zooms-in/"}, {"id": "priceshop-001", "src": "priceshop", "kind": "review", "date": "2026-10-28", "title": "Samsung Galaxy Tab S12+ review: My MacBook stayed in the drawer all week", "url": "https://my.priceshop.com/en/news/samsung-galaxy-tab-s12-malaysia-review-my-macbook-stayed-in-the-drawer-all-week/"}, {"id": "priceshop-012", "src": "priceshop", "kind": "review", "date": "2026-10-05", "title": "Poco F9 Pro Malaysia review: All grown up, price tag included", "url": "https://my.priceshop.com/en/news/poco-f9-pro-malaysia-review-all-grown-up-price-tag-included/"}, {"id": "priceshop-027", "src": "priceshop", "kind": "review", "date": "2026-04-29", "title": "myFirst Fone M1 review: A smart first device for kids, built with safety in mind", "url": "https://my.priceshop.com/en/news/myfirst-fone-m1-review-a-smart-first-device-for-kids-built-with-safety-in-mind/"}, {"id": "hrga-104", "src": "hrga", "kind": "review", "date": "2026-05-05", "title": "Ulasan boAt Nirvana Ion: Earbuds Mampu Milik Yang Lebih Praktikal Daripada Dijangka", "url": "https://www.hrga.my/2026/05/05/ulasan-boat-nirvana-ion-earbuds-bajet-dengan-bateri-sehingga-120-jam-a2/"}, {"id": "hrga-109", "src": "hrga", "kind": "review", "date": "2026-01-30", "title": "Ulasan Xiaomi 15T Pro – Harga Mampu Milik, Prestasi Setaraf Flagship?", "url": "https://www.hrga.my/2026/01/30/ulasan-xiaomi-15t-pro-harga-mampu-milik-dengan-prestasi-setaraf-flagship/"}, {"id": "justzan-064", "src": "justzan", "kind": "review", "date": "2025-12-06", "title": "Living With the BougeRV Portable Air Conditioner — A Complete Take After Weeks of Testing", "url": "https://justzan.com/a-complete-take-after-weeks-of-testing-bougerv-air-conditioner/"}, {"id": "justzan-069", "src": "justzan", "kind": "review", "date": "2025-07-29", "title": "JustZan Ballet Rotating Desktop Fan Review: Small But Mighty Cooling Solution", "url": "https://justzan.com/justzan-ballet-rotating-desktop-fan-review-compact-quiet-and-powerful/"}, {"id": "justzan-072", "src": "justzan", "kind": "review", "date": "2025-08-05", "title": "JustZan Foldable Fan With Cooling Pad Review: A Handy Cooling Gadget That Does More Than You’d Expect", "url": "https://justzan.com/justzan-mini-foldable-cooling-pad-fan-review-a-handy-cooling-gadget/"}, {"id": "priceshop-009", "src": "priceshop", "kind": "feature", "date": "2026-10-13", "title": "7 life-saving gadgets under RM50 that are actually worth buying", "url": "https://my.priceshop.com/en/news/7-life-saving-gadgets-under-rm50-that-are-actually-worth-buying/"}, {"id": "priceshop-013", "src": "priceshop", "kind": "feature", "date": "2026-10-01", "title": "Huawei Pura X View first impressions: Its unusual shape is what stands out", "url": "https://my.priceshop.com/en/news/huawei-pura-x-view-first-impressions-its-unusual-shape-is-what-stands-out/"}, {"id": "priceshop-023", "src": "priceshop", "kind": "feature", "date": "2026-08-05", "title": "Selling your old phone? Follow these steps to keep your data safe", "url": "https://my.priceshop.com/en/news/selling-your-old-phone-follow-these-steps-to-keep-your-data-safe/"}, {"id": "hrga-203", "src": "hrga", "kind": "feature", "date": "2026-09-02", "title": "Bila Waktu Terbaik Untuk Tukar Telefon? Ini Perkara Yang Perlu Anda Pertimbangkan", "url": "https://www.hrga.my/2026/09/02/bila-waktu-terbaik-untuk-tukar-telefon-ini-perkara-yang-perlu-anda-pertimbangkan-a2/"}, {"id": "justzan-066", "src": "justzan", "kind": "feature", "date": "2025-08-12", "title": "Best Fan for Bedside? Comparing JustZan’s Desktop Circulator Fan vs. Ballet Fan for Sleep Use", "url": "https://justzan.com/desktop-circulator-fan-vs-ballet-fan-for-sleep-use/"}];
   const PUB={priceshop:'PriceShop',hrga:'Hrga.my',justzan:'JustZan'},LANG={priceshop:'EN',hrga:'BM',justzan:'EN'},KIND={review:'Review',feature:'Guide'};
   const fmt=d=>new Date(d+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
 
