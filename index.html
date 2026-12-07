@@ -205,11 +205,13 @@ section{padding-block:80px}
 .tools span{font-size:13px;padding:6px 11px;border-radius:999px;border:1px solid var(--line)}
 
 .strip{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
-.strip div{display:flex;gap:16px;align-items:center;padding:30px 22px;min-width:0}
-.strip div + div{border-left:1px solid var(--line)}
-.strip svg{width:40px;height:40px;stroke:var(--lime);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
-.strip b{display:block;font-size:15px;letter-spacing:.04em;text-transform:uppercase}
-.strip span{font-size:14px;color:var(--muted)}
+.strip > div{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:30px 24px;min-width:0}
+.strip > div + div{border-left:1px solid var(--line)}
+.strip svg{width:36px;height:36px;stroke:var(--lime);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;margin-bottom:4px}
+.strip b{display:block;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+.strip span{display:block;font-size:14px;color:var(--muted);line-height:1.45}
+.strip .langs{display:flex;flex-wrap:wrap;gap:6px}
+.strip .langs span{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink);padding:4px 10px;border:1px solid var(--line);border-radius:999px;white-space:nowrap}
 
 .contact{background:var(--lime);color:var(--on-lime);border-radius:18px;padding:40px;display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
 .contact h2{font-family:var(--f-display);font-size:clamp(42px,6vw,76px);line-height:.95;text-transform:uppercase}
@@ -237,8 +239,8 @@ footer{padding-block:30px 50px;color:var(--muted);font-size:13px}
   .stats,.strip,.photos{grid-template-columns:1fr 1fr}
   .tgroups{grid-template-columns:1fr 1fr}
   .pages{grid-template-columns:1fr}
-  .stat:nth-child(3),.strip div:nth-child(3){border-left:0}
-  .stat:nth-child(n+3),.strip div:nth-child(n+3){border-top:1px solid var(--line)}
+  .stat:nth-child(3),.strip > div:nth-child(3){border-left:0}
+  .stat:nth-child(n+3),.strip > div:nth-child(n+3){border-top:1px solid var(--line)}
   .bar nav{display:none}
   .own{padding:28px 22px;gap:20px}
 }
@@ -246,7 +248,7 @@ footer{padding-block:30px 50px;color:var(--muted);font-size:13px}
   .cards{grid-template-columns:1fr 1fr}
   .page{grid-template-columns:90px 1fr}
   .stats,.strip,.tgroups{grid-template-columns:1fr}
-  .stat + .stat,.strip div + div{border-left:0;border-top:1px solid var(--line)}
+  .stat + .stat,.strip > div + div{border-left:0;border-top:1px solid var(--line)}
   .contact{padding:28px 22px}
   .bar .btn{display:none}
   .photo{width:min(360px,100%)}
@@ -521,10 +523,10 @@ footer{padding-block:30px 50px;color:var(--muted);font-size:13px}
 </div></section>
 
 <div class="wrap"><div class="strip">
-  <div><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="6" width="22" height="28" rx="2"/><path d="M12 13h12M12 18h12M12 23h8"/></svg><div><b>Media-side view</b><span>I know what journalists need</span></div></div>
-  <div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 10h14v10H14l-4 4v-4H8zM18 24v4h8l4 4v-4h2V18h-6"/></svg><div><b>Multilingual</b><span>🇬🇧 English · 🇲🇾 Malay · 🇪🇸 Spanish · 🇸🇦 Arabic</span></div></div>
-  <div><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="10" width="20" height="16" rx="2"/><path d="M26 15l8-4v14l-8-4M14 30h6"/></svg><div><b>Camera ready</b><span>Host, film and edit</span></div></div>
-  <div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 32h28M10 28V20M17 28V14M24 28V18M31 28V9"/></svg><div><b>Results tracked</b><span>Analytics and KPI reports</span></div></div>
+  <div><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="6" width="22" height="28" rx="2"/><path d="M12 13h12M12 18h12M12 23h8"/></svg><b>Media-side view</b><span>I know what journalists need</span></div>
+  <div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 10h14v10H14l-4 4v-4H8zM18 24v4h8l4 4v-4h2V18h-6"/></svg><b>Multilingual</b><div class="langs"><span>🇬🇧 English</span><span>🇲🇾 Malay</span><span>🇪🇸 Spanish</span><span>🇸🇦 Arabic</span></div></div>
+  <div><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="10" width="20" height="16" rx="2"/><path d="M26 15l8-4v14l-8-4M14 30h6"/></svg><b>Camera ready</b><span>Host, film and edit</span></div>
+  <div><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 32h28M10 28V20M17 28V14M24 28V18M31 28V9"/></svg><b>Results tracked</b><span>Analytics and KPI reports</span></div>
 </div></div>
 
 <section id="contact"><div class="wrap">
